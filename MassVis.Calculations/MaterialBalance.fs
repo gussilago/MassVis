@@ -1,6 +1,8 @@
 namespace MassVis.Calculations
 
 module MaterialBalance =
-    // Contract only. Implement and test reconciliation in a later iteration.
+    // Candidate signed adjustment = independent survey minus recorded stock.
+    // This is a calculation, not an inventory mutation or automatic approval.
     let reconcile (recorded: QuantityRange) (surveyed: QuantityRange) : QuantityRange =
-        raise (System.NotImplementedException("Calculation is not implemented."))
+        Validation.nonNegativeRange "surveyed" surveyed
+        Uncertainty.subtract surveyed recorded

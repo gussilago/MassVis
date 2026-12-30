@@ -1,6 +1,9 @@
 namespace MassVis.Calculations
 
 module MaterialMatching =
-    // Contract only. Implement and test material matching including approved criteria in a later iteration.
+    // Quantity sufficiency only. This does not certify material quality,
+    // approvals, eligibility, waste classification or suitability for a project.
     let matches (availableTonnes: decimal) (requiredTonnes: decimal) : bool =
-        raise (System.NotImplementedException("Calculation is not implemented."))
+        Validation.nonNegative "availableTonnes" availableTonnes
+        Validation.nonNegative "requiredTonnes" requiredTonnes
+        availableTonnes >= requiredTonnes

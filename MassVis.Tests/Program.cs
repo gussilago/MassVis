@@ -70,6 +70,7 @@ Check(LanguagePolicy.SecondaryLanguageFor(admin with { WorkingLanguage = "yi" })
     "Report policy supports a minority-language secondary language");
 Check(LanguagePolicy.SecondaryLanguageFor(admin) is null, "Swedish output does not duplicate itself");
 
+count += CalculationChecks.Run();
 Console.WriteLine($"{count} preview checks passed.");
 
 void Check(bool condition, string name)

@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
     <Compile Include="Contracts.fs" />
-    <Compile Include="Measurement.fs" />
     <Compile Include="Uncertainty.fs" />
+    <Compile Include="Measurement.fs" />
     <Compile Include="Inventory.fs" />
     <Compile Include="ZoneCapacity.fs" />
     <Compile Include="MaterialBalance.fs" />

@@ -34,4 +34,4 @@ One zone can provisionally reference multiple identifiable piles. Confirm the re
 - Distinguish estimated inventory value from estimated realised reuse savings. Capture relevant historical unit price; handle non-mass units explicitly. Confirm cost baseline and treatment/transport costs before reporting net savings.
 - PDF and on-screen report should use the same report data and access rules.
 
-No operational rule enforcement or calculation has been implemented in this initial baseline.
+The first pure mathematical engine is implemented on the calculation feature branch; see CalculationEngine.md. No operational rule enforcement, persistence, approval or stock mutation is activated by these functions.

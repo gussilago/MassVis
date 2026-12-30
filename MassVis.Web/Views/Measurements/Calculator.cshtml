@@ -1,0 +1,55 @@
+@model CalculationPreviewViewModel
+@{
+    ViewData["Title"] = "Beräkningsmotor – förhandsvisning";
+}
+<div class="page-header">
+    <div>
+        <a class="back-link" asp-action="Index">Mätningar</a>
+        <h1>Beräkningsmotor – förhandsvisning</h1>
+    </div>
+</div>
+<div class="notice">Endast exempelvärden. Inga beräkningar ändrar lager, transportorder eller andra verksamhetsdata. Densitet och effektiv lagringshöjd anges manuellt.</div>
+<form asp-action="Calculate" method="post" class="form-stack">
+    @if (!ViewData.ModelState.IsValid)
+    {
+        <div asp-validation-summary="All" class="error" role="alert"></div>
+    }
+    <div class="card-grid">
+        <section class="card form-stack">
+            <h2>Zonkapacitet</h2>
+            <label asp-for="GridCellSideMetres">Rutsida (m)</label>
+            <input asp-for="GridCellSideMetres" type="text" inputmode="decimal" />
+            <label asp-for="FullCells">Hela rutor</label>
+            <input asp-for="FullCells" type="number" min="0" step="1" />
+            <label asp-for="HalfCells">Halva rutor</label>
+            <input asp-for="HalfCells" type="number" min="0" step="1" />
+            <label asp-for="EffectiveHeightMetres">Effektiv lagringshöjd (m)</label>
+            <input asp-for="EffectiveHeightMetres" type="text" inputmode="decimal" />
+        </section>
+        <section class="card form-stack">
+            <h2>Last och materialvärde</h2>
+            <label asp-for="TruckBedCapacityCubicMetres">Flakkapacitet (m³)</label>
+            <input asp-for="TruckBedCapacityCubicMetres" type="text" inputmode="decimal" />
+            <label asp-for="FillPercentage">Fyllnadsgrad (%)</label>
+            <input asp-for="FillPercentage" type="text" inputmode="decimal" />
+            <label asp-for="DensityTonnesPerCubicMetre">Uppskattad volymdensitet (ton/m³)</label>
+            <input asp-for="DensityTonnesPerCubicMetre" type="text" inputmode="decimal" />
+            <label asp-for="UnitPriceSekPerTonne">Exempelpris (kr/ton)</label>
+            <input asp-for="UnitPriceSekPerTonne" type="text" inputmode="decimal" />
+        </section>
+    </div>
+    <small>Decimaltecken: komma.</small>
+    <button class="button primary" type="submit">Beräkna</button>
+</form>
+@if (Model.Result is { } result)
+{
+    <h2>Beräknade exempelresultat</h2>
+    <section class="stat-grid" aria-label="Beräkningsresultat" aria-live="polite">
+        <div class="card stat"><span>Zonens yta</span><strong>@result.ZoneAreaSquareMetres.ToString("0.##")</strong><small>m²</small></div>
+        <div class="card stat"><span>Uppskattad zonvolym</span><strong>@result.ZoneVolumeCubicMetres.ToString("0.##")</strong><small>m³</small></div>
+        <div class="card stat"><span>Uppskattad lastvolym</span><strong>@result.LoadVolumeCubicMetres.ToString("0.##")</strong><small>m³</small></div>
+        <div class="card stat"><span>Uppskattad lastmassa</span><strong>@result.LoadMassTonnes.ToString("0.##")</strong><small>ton</small></div>
+        <div class="card stat"><span>Uppskattat lastvärde</span><strong>@result.LoadValueSek.ToString("0.##")</strong><small>kr</small></div>
+    </section>
+    <small>Resultaten visas med högst två decimaler. Beräkningsmotorn använder decimalprecision.</small>
+}

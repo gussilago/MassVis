@@ -14,3 +14,5 @@ Initial baseline is a broad, locally demonstrable structure, preceding the forma
 10. Implement municipal identity, record-level authorization, persistence-backed audit, backup and operational validation before production.
 
 Use small feature branches, reviewable commits and real tests. Retain actual dates and feedback. Do not claim incomplete functionality as implemented.
+
+Calculation branch: initial deterministic arithmetic and a non-persistent calculator preview can be built independently before the validated operational integration steps. No municipal parameters are assumed in this branch; see CalculationEngine.md.

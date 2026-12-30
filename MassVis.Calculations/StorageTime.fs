@@ -1,6 +1,7 @@
 namespace MassVis.Calculations
 
 module StorageTime =
-    // Contract only. Implement and test storage deadline calculation in a later iteration.
+    // The applicable deadline must be supplied by the approved business rule.
+    // Zero = due today; negative = overdue. No timezone or year-length guess.
     let remainingDays (deadline: System.DateOnly) (today: System.DateOnly) : int =
-        raise (System.NotImplementedException("Calculation is not implemented."))
+        deadline.DayNumber - today.DayNumber

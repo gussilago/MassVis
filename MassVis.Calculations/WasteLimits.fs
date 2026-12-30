@@ -1,6 +1,9 @@
 namespace MassVis.Calculations
 
 module WasteLimits =
-    // Contract only. Implement and test annual limit calculation in a later iteration.
+    // Apply to cumulative eligible receipts in the same permit group and year.
+    // Removing stock does not reduce received tonnes. Negative means exceeded.
     let remaining (annualLimitTonnes: decimal) (receivedTonnes: decimal) : decimal =
-        raise (System.NotImplementedException("Calculation is not implemented."))
+        Validation.nonNegative "annualLimitTonnes" annualLimitTonnes
+        Validation.nonNegative "receivedTonnes" receivedTonnes
+        annualLimitTonnes - receivedTonnes

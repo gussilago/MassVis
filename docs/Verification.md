@@ -21,3 +21,7 @@ Outcome must be documented after actual execution.
 60 structural assertions passed: all project references resolve, the solution lists all projects, JSON parses, all nine F# calculation module boundaries and shared contracts are present, and the 19 feature-catalog entries match their navigation paths and server-side controller access checks. The expected preview views exist. Git staged whitespace validation passed.
 
 The .NET build and 22 executable preview checks were not run because the .NET SDK was unavailable. No browser/runtime or security validation has been claimed.
+
+## Calculation feature branch
+
+Run `dotnet run --project MassVis.Tests` after building the solution. CalculationChecks adds formula, edge case, interval, validation and C#/F# integration checks. The authoring environment has no .NET runtime; compilation and execution remain pending. The calculator preview is non-persistent and uses illustrative inputs only.
