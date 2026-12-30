@@ -70,7 +70,7 @@ app.UseAuthentication();
 app.Use(async (context, next) =>
 {
     var preferences = context.RequestServices.GetRequiredService<UserPreferencesService>();
-    CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(preferences.Get(context.User.GetActor()?.UserId).Language);
+    CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(preferences.Get(context.User.GetActor()).Language);
     await next();
 });
 app.UseAuthorization();

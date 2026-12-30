@@ -44,6 +44,32 @@ Throws<InvalidOperationException>(() => guard.SetMeasurementRequirement(admin, t
 guard.SetMeasurementMethod(admin, MeasurementMethodCode.Weighbridge, true, "guard");
 guard.SetMeasurementRequirement(admin, true, "guard");
 Throws<InvalidOperationException>(() => guard.SetMeasurementMethod(admin, MeasurementMethodCode.Weighbridge, false, "guard"), "Last required method cannot be disabled");
+// Language scope is a capability, independent of feature access.
+foreach (var role in Enum.GetValues<UserRole>())
+{
+    Check(LanguagePolicy.IsAllowed(role, "sv") && LanguagePolicy.IsAllowed(role, "fi")
+        && LanguagePolicy.IsAllowed(role, "fit") && LanguagePolicy.IsAllowed(role, "yi")
+        && LanguagePolicy.IsAllowed(role, "se") && LanguagePolicy.IsAllowed(role, "rom"),
+        $"{role}: Swedish and minority languages");
+    foreach (var language in new[] { "en", "pl", "ro", "so", "ar", "de", "fr", "es", "ru" })
+        Check(LanguagePolicy.IsAllowed(role, language) == (role == UserRole.Driver),
+            $"{role}: {language} driver-only");
+    Check(!LanguagePolicy.IsAllowed(role, "unknown"), $"{role}: unknown language rejected");
+}
+var bilingualAudit = new AuditService(new PreviewAuditRepository());
+bilingualAudit.Record(admin with { WorkingLanguage = "fi" }, AuditAction.Update, "Feature", "Orders", "language-fi");
+bilingualAudit.Record(driver with { WorkingLanguage = "pl" }, AuditAction.View, "Page", "Driver/Index", "language-pl");
+bilingualAudit.Record(admin with { WorkingLanguage = "ru" }, AuditAction.View, "Page", "Home/Index", "language-invalid");
+var languageEvents = bilingualAudit.Search(admin, new AuditQuery());
+Check(languageEvents.Count == 3, "One immutable audit event per action");
+Check(languageEvents.Single(x => x.CorrelationId == "language-fi").SecondaryLanguage == "fi",
+    "Finnish working context is snapshotted for bilingual audit");
+Check(languageEvents.Where(x => x.CorrelationId != "language-fi").All(x => x.SecondaryLanguage is null),
+    "Driver-only or invalid language cannot become an administrative output language");
+Check(LanguagePolicy.SecondaryLanguageFor(admin with { WorkingLanguage = "yi" }) == "yi",
+    "Report policy supports a minority-language secondary language");
+Check(LanguagePolicy.SecondaryLanguageFor(admin) is null, "Swedish output does not duplicate itself");
+
 Console.WriteLine($"{count} preview checks passed.");
 
 void Check(bool condition, string name)

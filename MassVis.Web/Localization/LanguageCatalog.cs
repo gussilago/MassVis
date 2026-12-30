@@ -1,3 +1,6 @@
+using MassVis.Business.Services;
+using MassVis.Data.Enums;
+
 namespace MassVis.Web.Localization;
 
 // A catalogue entry is not a promise that a complete translation exists.
@@ -26,6 +29,9 @@ public static class LanguageCatalog
         new("ru", "Русский", false, false)
     });
 
-    public static bool IsAvailable(string? code) =>
-        All.Any(x => x.PreviewAvailable && x.Code == code);
+    public static IEnumerable<LanguageOption> ForRole(UserRole role) =>
+        All.Where(x => LanguagePolicy.IsAllowed(role, x.Code));
+
+    public static bool IsAvailable(UserRole role, string? code) =>
+        ForRole(role).Any(x => x.PreviewAvailable && x.Code == code);
 }

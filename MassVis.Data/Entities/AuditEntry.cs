@@ -15,4 +15,6 @@ public sealed record AuditEntry(
     string Outcome,
     string? OldValue,
     string? NewValue,
-    string CorrelationId);
+    string CorrelationId,
+    // Snapshot at event time; Swedish is always the primary administrative language.
+    string? SecondaryLanguage = null);

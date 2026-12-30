@@ -20,7 +20,7 @@ public sealed class AuditService : IAuditService
     {
         _repository.Append(new AuditEntry(Guid.NewGuid(), DateTimeOffset.UtcNow, actor.UserId,
             actor.Name, actor.Role.ToString(), action, targetType, targetId, outcome,
-            oldValue, newValue, correlationId));
+            oldValue, newValue, correlationId, LanguagePolicy.SecondaryLanguageFor(actor)));
     }
 
     public IReadOnlyList<AuditEntry> Search(Actor actor, AuditQuery query)

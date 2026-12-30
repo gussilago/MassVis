@@ -1,4 +1,5 @@
 using System.Collections.Concurrent;
+using MassVis.Business.DTOs;
 
 namespace MassVis.Web.Localization;
 
@@ -14,16 +15,22 @@ public sealed class UserPreferencesService
 {
     private readonly ConcurrentDictionary<string, UserPreferences> _preferences = new();
 
-    public UserPreferences Get(string? userId) =>
-        userId is not null && _preferences.TryGetValue(userId, out var value)
-            ? value : UserPreferences.Default;
-
-    public void Save(string userId, UserPreferences preferences)
+    public UserPreferences Get(Actor? actor)
     {
-        if (!LanguageCatalog.IsAvailable(preferences.Language) ||
+        if (actor is null || !_preferences.TryGetValue(actor.UserId, out var value))
+            return UserPreferences.Default;
+
+        // A role change must not preserve a language unavailable to the new role.
+        return LanguageCatalog.IsAvailable(actor.Role, value.Language)
+            ? value : value with { Language = UserPreferences.Default.Language };
+    }
+
+    public void Save(Actor actor, UserPreferences preferences)
+    {
+        if (!LanguageCatalog.IsAvailable(actor.Role, preferences.Language) ||
             !UserPreferences.IsValidColourMode(preferences.ColourMode))
             throw new ArgumentException("Unsupported presentation preferences.", nameof(preferences));
 
-        _preferences[userId] = preferences;
+        _preferences[actor.UserId] = preferences;
     }
 }

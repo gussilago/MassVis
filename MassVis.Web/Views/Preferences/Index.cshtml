@@ -3,6 +3,7 @@
 @{
     ViewData["Title"] = T["Preferences"];
     ViewData["LocalizedContent"] = true;
+    var languages = LanguageCatalog.ForRole(User.RequireActor().Role).ToArray();
 }
 <div class="page-header">
     <h1>@T["Preferences"]</h1>
@@ -15,7 +16,7 @@
     <h2>@T["Language"]</h2>
     <label for="language">@T["InterfaceLanguage"]</label>
     <select id="language" name="language">
-        @foreach (var language in LanguageCatalog.All.Where(x => x.PreviewAvailable))
+        @foreach (var language in languages.Where(x => x.PreviewAvailable))
         {
             <option value="@language.Code" selected="@(Model.Language == language.Code)" lang="@language.Code">@language.Name</option>
         }
@@ -24,7 +25,7 @@
     <details>
         <summary>@T["PlannedLanguages"]</summary>
         <ul class="language-list">
-            @foreach (var language in LanguageCatalog.All.Where(x => !x.PreviewAvailable))
+            @foreach (var language in languages.Where(x => !x.PreviewAvailable))
             {
                 <li><bdi lang="@language.Code">@language.Name</bdi></li>
             }

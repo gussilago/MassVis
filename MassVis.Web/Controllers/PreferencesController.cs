@@ -20,17 +20,17 @@ public sealed class PreferencesController : Controller
     }
 
     [HttpGet]
-    public IActionResult Index() => View(_preferences.Get(User.RequireActor().UserId));
+    public IActionResult Index() => View(_preferences.Get(User.RequireActor()));
 
     [HttpPost]
     public IActionResult Save(string language, string colourMode)
     {
-        if (!ModelState.IsValid || !LanguageCatalog.IsAvailable(language) ||
+        var actor = User.RequireActor();
+        if (!ModelState.IsValid || !LanguageCatalog.IsAvailable(actor.Role, language) ||
             !UserPreferences.IsValidColourMode(colourMode))
             return BadRequest();
 
-        var actor = User.RequireActor();
-        _preferences.Save(actor.UserId, new UserPreferences(language, colourMode));
+        _preferences.Save(actor, new UserPreferences(language, colourMode));
         // Record the action, not the user's language or accessibility preference.
         _audit.Record(actor, AuditAction.Update, "UserPreferences", actor.UserId, HttpContext.TraceIdentifier);
         TempData["PreferencesSaved"] = "true";

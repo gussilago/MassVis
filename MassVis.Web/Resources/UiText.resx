@@ -118,4 +118,25 @@
   <data name="Description.Users" xml:space="preserve"><value>Roller och framtida identitetskoppling</value></data>
   <data name="Feature.Audit" xml:space="preserve"><value>Aktivitetslogg</value></data>
   <data name="Description.Audit" xml:space="preserve"><value>Sökbar revisionshistorik</value></data>
+  <data name="Audit.Action.View" xml:space="preserve"><value>Visning</value></data>
+  <data name="Audit.Action.Create" xml:space="preserve"><value>Skapad</value></data>
+  <data name="Audit.Action.Update" xml:space="preserve"><value>Ändrad</value></data>
+  <data name="Audit.Action.Disable" xml:space="preserve"><value>Inaktiverad</value></data>
+  <data name="Audit.Action.Enable" xml:space="preserve"><value>Aktiverad</value></data>
+  <data name="Audit.Action.Approve" xml:space="preserve"><value>Godkänd</value></data>
+  <data name="Audit.Action.Reject" xml:space="preserve"><value>Avslagen</value></data>
+  <data name="Audit.Action.Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Audit.Action.AccessDenied" xml:space="preserve"><value>Åtkomst nekad</value></data>
+  <data name="Audit.Action.SignInPreview" xml:space="preserve"><value>Val av demoroll</value></data>
+  <data name="Audit.Action.SignOutPreview" xml:space="preserve"><value>Avslutad förhandsvisning</value></data>
+  <data name="Audit.Action.Adjustment" xml:space="preserve"><value>Justering</value></data>
+  <data name="Audit.Outcome.Succeeded" xml:space="preserve"><value>Utförd</value></data>
+  <data name="Audit.Outcome.Denied" xml:space="preserve"><value>Nekad</value></data>
+  <data name="Audit.Target.Page" xml:space="preserve"><value>Sida</value></data>
+  <data name="Audit.Target.Feature" xml:space="preserve"><value>Funktion</value></data>
+  <data name="Audit.Target.MeasurementMethod" xml:space="preserve"><value>Mätmetod</value></data>
+  <data name="Audit.Target.WorkflowSetting" xml:space="preserve"><value>Arbetsflödesinställning</value></data>
+  <data name="Audit.Target.MaterialType" xml:space="preserve"><value>Materialtyp</value></data>
+  <data name="Audit.Target.UserPreferences" xml:space="preserve"><value>Personliga inställningar</value></data>
+  <data name="Audit.Target.PreviewRole" xml:space="preserve"><value>Förhandsvisningsroll</value></data>
 </root>

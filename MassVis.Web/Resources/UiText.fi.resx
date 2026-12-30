@@ -118,4 +118,25 @@
   <data name="Description.Users" xml:space="preserve"><value>Roolit ja tuleva tunnistusintegraatio</value></data>
   <data name="Feature.Audit" xml:space="preserve"><value>Tapahtumaloki</value></data>
   <data name="Description.Audit" xml:space="preserve"><value>Haettava tarkastushistoria</value></data>
+  <data name="Audit.Action.View" xml:space="preserve"><value>Katselu</value></data>
+  <data name="Audit.Action.Create" xml:space="preserve"><value>Luotu</value></data>
+  <data name="Audit.Action.Update" xml:space="preserve"><value>Muutettu</value></data>
+  <data name="Audit.Action.Disable" xml:space="preserve"><value>Poistettu käytöstä</value></data>
+  <data name="Audit.Action.Enable" xml:space="preserve"><value>Otettu käyttöön</value></data>
+  <data name="Audit.Action.Approve" xml:space="preserve"><value>Hyväksytty</value></data>
+  <data name="Audit.Action.Reject" xml:space="preserve"><value>Hylätty</value></data>
+  <data name="Audit.Action.Export" xml:space="preserve"><value>Vienti</value></data>
+  <data name="Audit.Action.AccessDenied" xml:space="preserve"><value>Pääsy evätty</value></data>
+  <data name="Audit.Action.SignInPreview" xml:space="preserve"><value>Esikatseluroolin valinta</value></data>
+  <data name="Audit.Action.SignOutPreview" xml:space="preserve"><value>Esikatselu päättynyt</value></data>
+  <data name="Audit.Action.Adjustment" xml:space="preserve"><value>Korjaus</value></data>
+  <data name="Audit.Outcome.Succeeded" xml:space="preserve"><value>Suoritettu</value></data>
+  <data name="Audit.Outcome.Denied" xml:space="preserve"><value>Evätty</value></data>
+  <data name="Audit.Target.Page" xml:space="preserve"><value>Sivu</value></data>
+  <data name="Audit.Target.Feature" xml:space="preserve"><value>Toiminto</value></data>
+  <data name="Audit.Target.MeasurementMethod" xml:space="preserve"><value>Mittausmenetelmä</value></data>
+  <data name="Audit.Target.WorkflowSetting" xml:space="preserve"><value>Työnkulun asetus</value></data>
+  <data name="Audit.Target.MaterialType" xml:space="preserve"><value>Materiaalityyppi</value></data>
+  <data name="Audit.Target.UserPreferences" xml:space="preserve"><value>Henkilökohtaiset asetukset</value></data>
+  <data name="Audit.Target.PreviewRole" xml:space="preserve"><value>Esikatselurooli</value></data>
 </root>

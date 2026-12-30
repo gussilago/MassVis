@@ -2,7 +2,7 @@
 @inject MassVis.Web.Localization.UserPreferencesService Preferences
 @{
     var actor = User.GetActor();
-    var preferences = Preferences.Get(actor?.UserId);
+    var preferences = Preferences.Get(actor);
     var localizedContent = ViewData["LocalizedContent"] is true;
     var contentLanguage = localizedContent ? preferences.Language : "sv";
     var controller = ViewContext.RouteData.Values["controller"]?.ToString();

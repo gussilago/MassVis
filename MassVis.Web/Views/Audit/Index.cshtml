@@ -1,4 +1,5 @@
 @model AuditViewModel
+@using MassVis.Web.Localization
 @{ ViewData["Title"] = "Aktivitetslogg"; }
 <div class="page-header"><div><h1>Aktivitetslogg</h1><p>Vem gjorde vad, när och i vilken arbetsyta?</p></div></div>
 <div class="notice">Förhandsvisningens händelser försvinner när programmet startas om.</div>
@@ -20,9 +21,22 @@
             <tbody>
             @foreach(var entry in Model.Entries)
             {
+                var actionText = AuditText.Secondary("Audit.Action." + entry.Action, entry.SecondaryLanguage);
+                var targetText = AuditText.Secondary("Audit.Target." + entry.TargetType, entry.SecondaryLanguage);
+                var outcomeText = AuditText.Secondary("Audit.Outcome." + entry.Outcome, entry.SecondaryLanguage);
                 <tr><td>@entry.OccurredAt.UtcDateTime.ToString("yyyy-MM-dd HH:mm:ss")</td><td>@entry.ActorName<small>@entry.ActorId</small></td>
-                    <td>@Navigation.AuditName(entry.Action)</td><td>@entry.TargetType<small>@entry.TargetId</small></td><td>@entry.OldValue @(entry.NewValue is null ? "" : "→") @entry.NewValue</td>
-                    <td>@(entry.Outcome == "Succeeded" ? "Utförd" : entry.Outcome == "Denied" ? "Nekad" : entry.Outcome)</td><td><small>@entry.CorrelationId</small></td></tr>
+                    <td>@Navigation.AuditName(entry.Action)
+                        @if (actionText is not null) { <small lang="@entry.SecondaryLanguage">@actionText</small> }
+                        else if (entry.SecondaryLanguage is not null) { <small>Översättning saknas (@entry.SecondaryLanguage)</small> }
+                    </td>
+                    <td>@AuditText.SwedishTarget(entry.TargetType)
+                        @if (targetText is not null) { <small lang="@entry.SecondaryLanguage">@targetText</small> }
+                        <small>@entry.TargetType · @entry.TargetId</small>
+                    </td>
+                    <td>@entry.OldValue @(entry.NewValue is null ? "" : "→") @entry.NewValue</td>
+                    <td>@(entry.Outcome == "Succeeded" ? "Utförd" : entry.Outcome == "Denied" ? "Nekad" : entry.Outcome)
+                        @if (outcomeText is not null) { <small lang="@entry.SecondaryLanguage">@outcomeText</small> }
+                    </td><td><small>@entry.CorrelationId</small></td></tr>
             }
             </tbody>
         </table>
