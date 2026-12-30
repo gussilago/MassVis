@@ -1,32 +1,33 @@
 @inject IConfigurationService Configuration
 @{
-    ViewData["Title"] = "Översikt";
+    ViewData["Title"] = T["Overview"];
+    ViewData["LocalizedContent"] = true;
     var role = User.RequireActor().Role;
     var items = Navigation.Items.Where(x => Configuration.CanAccess(role, x.Feature)).ToArray();
 }
 <div class="page-header">
-    <div><h1>Översikt</h1><p>@Navigation.RoleName(role)</p></div>
+    <div><h1>@T["Overview"]</h1><p>@T["Role." + role]</p></div>
     @if (Configuration.CanAccess(role, FeatureCode.Configuration))
     {
-        <a class="button primary" asp-controller="Configuration" asp-action="Index">＋ Hantera funktioner</a>
+        <a class="button primary" asp-controller="Configuration" asp-action="Index">＋ @T["ManageFeatures"]</a>
     }
 </div>
 @if (role is UserRole.Administrator or UserRole.FacilityManager or UserRole.ReportViewer)
 {
-    <section class="stat-grid" aria-label="Nyckeltal">
-        <div class="card stat"><span>Material i lager</span><strong>—</strong><small>ton</small></div>
-        <div class="card stat"><span>Beräknat lagervärde</span><strong>—</strong><small>kr</small></div>
-        <div class="card stat"><span>Återanvändning i år</span><strong>—</strong><small>ton</small></div>
-        <div class="card stat"><span>Beräknad besparing</span><strong>—</strong><small>kr</small></div>
+    <section class="stat-grid" aria-label="@T["KeyFigures"]">
+        <div class="card stat"><span>@T["StockMaterial"]</span><strong>—</strong><small>ton</small></div>
+        <div class="card stat"><span>@T["StockValue"]</span><strong>—</strong><small>kr</small></div>
+        <div class="card stat"><span>@T["ReuseYear"]</span><strong>—</strong><small>ton</small></div>
+        <div class="card stat"><span>@T["EstimatedSavings"]</span><strong>—</strong><small>kr</small></div>
     </section>
 }
-<h2>Arbetsytor</h2>
-@if (items.Length == 0) { <p>Inga aktiva arbetsytor för denna roll.</p> }
+<h2>@T["Workspaces"]</h2>
+@if (items.Length == 0) { <p>@T["NoWorkspaces"]</p> }
 <div class="card-grid">
     @foreach (var item in items)
     {
         <a class="card navigation-card" asp-controller="@item.Controller" asp-action="Index">
-            <h3>@item.Definition.Name</h3><p>@item.Definition.Description</p>
+            <h3>@T["Feature." + item.Feature]</h3><p>@T["Description." + item.Feature]</p>
         </a>
     }
 </div>

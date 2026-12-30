@@ -1,0 +1,47 @@
+@model MassVis.Web.Localization.UserPreferences
+@using MassVis.Web.Localization
+@{
+    ViewData["Title"] = T["Preferences"];
+    ViewData["LocalizedContent"] = true;
+}
+<div class="page-header">
+    <h1>@T["Preferences"]</h1>
+</div>
+@if (TempData["PreferencesSaved"] is string)
+{
+    <div class="success" role="status"><span aria-hidden="true">✓</span> @T["PreferencesSaved"]</div>
+}
+<form asp-action="Save" method="post" class="card form-stack preferences-form">
+    <h2>@T["Language"]</h2>
+    <label for="language">@T["InterfaceLanguage"]</label>
+    <select id="language" name="language">
+        @foreach (var language in LanguageCatalog.All.Where(x => x.PreviewAvailable))
+        {
+            <option value="@language.Code" selected="@(Model.Language == language.Code)" lang="@language.Code">@language.Name</option>
+        }
+    </select>
+    <p>@T["TranslationNotice"]</p>
+    <details>
+        <summary>@T["PlannedLanguages"]</summary>
+        <ul class="language-list">
+            @foreach (var language in LanguageCatalog.All.Where(x => !x.PreviewAvailable))
+            {
+                <li><bdi lang="@language.Code">@language.Name</bdi></li>
+            }
+        </ul>
+    </details>
+    <h2>@T["Accessibility"]</h2>
+    <fieldset class="preference-options">
+        <legend>@T["ColourMode"]</legend>
+        <label><input type="radio" name="colourMode" value="standard" checked="@(Model.ColourMode == "standard")" /> @T["StandardColours"]</label>
+        <label><input type="radio" name="colourMode" value="high-contrast" checked="@(Model.ColourMode == "high-contrast")" /> @T["HighContrast"]</label>
+        <p>@T["ContrastDescription"]</p>
+        <div class="status-samples" aria-label="@T["StatusSamples"]">
+            <span class="sample-status sample-confirm"><b aria-hidden="true">✓</b> @T["Complete"]</span>
+            <span class="sample-status sample-warning"><b aria-hidden="true">!</b> @T["Attention"]</span>
+            <span class="sample-status sample-error"><b aria-hidden="true">×</b> @T["Deviation"]</span>
+        </div>
+    </fieldset>
+    <button class="button affirmative" type="submit"><span aria-hidden="true">✓</span> @T["SavePreferences"]</button>
+    <small>@T["PreviewStorage"]</small>
+</form>

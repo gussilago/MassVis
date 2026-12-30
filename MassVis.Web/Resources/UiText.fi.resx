@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SkipContent" xml:space="preserve"><value>Siirry sisältöön</value></data>
+  <data name="Preview" xml:space="preserve"><value>Paikallinen esikatselu</value></data>
+  <data name="SwitchRole" xml:space="preserve"><value>Vaihda roolia</value></data>
+  <data name="PageNavigation" xml:space="preserve"><value>Sivunavigointi</value></data>
+  <data name="BackLabel" xml:space="preserve"><value>Takaisin MassVisissä</value></data>
+  <data name="Back" xml:space="preserve"><value>Takaisin</value></data>
+  <data name="ForwardLabel" xml:space="preserve"><value>Eteenpäin MassVisissä</value></data>
+  <data name="Forward" xml:space="preserve"><value>Eteenpäin</value></data>
+  <data name="OpenMenu" xml:space="preserve"><value>Avaa valikko</value></data>
+  <data name="CloseMenu" xml:space="preserve"><value>Sulje valikko</value></data>
+  <data name="Menu" xml:space="preserve"><value>Valikko</value></data>
+  <data name="Close" xml:space="preserve"><value>Sulje</value></data>
+  <data name="MainMenu" xml:space="preserve"><value>Päävalikko</value></data>
+  <data name="Overview" xml:space="preserve"><value>Yleiskatsaus</value></data>
+  <data name="ExitPreview" xml:space="preserve"><value>Poistu esikatselusta</value></data>
+  <data name="Personal" xml:space="preserve"><value>Henkilökohtainen</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Omat asetukset</value></data>
+  <data name="PreferencesSaved" xml:space="preserve"><value>Asetukset tallennettu.</value></data>
+  <data name="Language" xml:space="preserve"><value>Kieli</value></data>
+  <data name="InterfaceLanguage" xml:space="preserve"><value>Näyttökieli</value></data>
+  <data name="TranslationNotice" xml:space="preserve"><value>Käännökset ovat esikatselun luonnoksia. Kääntämättömät sivut näytetään ruotsiksi.</value></data>
+  <data name="PlannedLanguages" xml:space="preserve"><value>Suunnitellut kielet ja kielimuodot</value></data>
+  <data name="Accessibility" xml:space="preserve"><value>Saavutettavuus</value></data>
+  <data name="ColourMode" xml:space="preserve"><value>Väritila</value></data>
+  <data name="StandardColours" xml:space="preserve"><value>Vakiovärit</value></data>
+  <data name="HighContrast" xml:space="preserve"><value>Suuri kontrasti – tila ei riipu väristä</value></data>
+  <data name="ContrastDescription" xml:space="preserve"><value>Molemmissa tiloissa tila ilmaistaan tekstillä ja symboleilla. Suuren kontrastin tilassa punainen ja vihreä korvataan selkeillä reunaviivoilla.</value></data>
+  <data name="StatusSamples" xml:space="preserve"><value>Tilaesimerkit</value></data>
+  <data name="Complete" xml:space="preserve"><value>Valmis</value></data>
+  <data name="Attention" xml:space="preserve"><value>Huomio</value></data>
+  <data name="Deviation" xml:space="preserve"><value>Poikkeama</value></data>
+  <data name="SavePreferences" xml:space="preserve"><value>Tallenna asetukset</value></data>
+  <data name="PreviewStorage" xml:space="preserve"><value>Asetukset koskevat esikatselurooliasi järjestelmän uudelleenkäynnistykseen asti.</value></data>
+  <data name="UntranslatedPage" xml:space="preserve"><value>Tämä sivu näytetään toistaiseksi ruotsiksi.</value></data>
+  <data name="DevelopmentFooter" xml:space="preserve"><value>Kehitysversio · Vain testitietoja</value></data>
+  <data name="Role.Driver" xml:space="preserve"><value>Kuljettaja</value></data>
+  <data name="Role.Sampler" xml:space="preserve"><value>Näytteenottaja</value></data>
+  <data name="Role.FacilityManager" xml:space="preserve"><value>Laitoksen vastuuhenkilö</value></data>
+  <data name="Role.ReportViewer" xml:space="preserve"><value>Raporttien lukija</value></data>
+  <data name="Role.Administrator" xml:space="preserve"><value>Ylläpitäjä</value></data>
+  <data name="Group.Arbete" xml:space="preserve"><value>Työ</value></data>
+  <data name="Group.Material" xml:space="preserve"><value>Materiaalit</value></data>
+  <data name="Group.Uppföljning" xml:space="preserve"><value>Seuranta</value></data>
+  <data name="Group.Administration" xml:space="preserve"><value>Hallinta</value></data>
+  <data name="ManageFeatures" xml:space="preserve"><value>Hallitse toimintoja</value></data>
+  <data name="KeyFigures" xml:space="preserve"><value>Tunnusluvut</value></data>
+  <data name="StockMaterial" xml:space="preserve"><value>Materiaali varastossa</value></data>
+  <data name="StockValue" xml:space="preserve"><value>Arvioitu varastoarvo</value></data>
+  <data name="ReuseYear" xml:space="preserve"><value>Uudelleenkäyttö tänä vuonna</value></data>
+  <data name="EstimatedSavings" xml:space="preserve"><value>Arvioitu säästö</value></data>
+  <data name="Workspaces" xml:space="preserve"><value>Työtilat</value></data>
+  <data name="NoWorkspaces" xml:space="preserve"><value>Tällä roolilla ei ole aktiivisia työtiloja.</value></data>
+  <data name="TodayTransport" xml:space="preserve"><value>Päivän kuljetustehtävät</value></data>
+  <data name="ExampleJob" xml:space="preserve"><value>Esimerkkitehtävä</value></data>
+  <data name="SoilTransport" xml:space="preserve"><value>Maa-ainesten kuljetus</value></data>
+  <data name="Pickup" xml:space="preserve"><value>Nouto</value></data>
+  <data name="WorksiteA" xml:space="preserve"><value>Työmaa A</value></data>
+  <data name="Delivery" xml:space="preserve"><value>Toimitus</value></data>
+  <data name="FacilityB" xml:space="preserve"><value>Laitos B</value></data>
+  <data name="RegisterPickup" xml:space="preserve"><value>Kirjaa nouto</value></data>
+  <data name="RegisterDelivery" xml:space="preserve"><value>Kirjaa toimitus</value></data>
+  <data name="ScanCode" xml:space="preserve"><value>Skannaa QR-koodi / paikkakoodi</value></data>
+  <data name="AddMeasurement" xml:space="preserve"><value>Lisää mittaus</value></data>
+  <data name="ReportDeviation" xml:space="preserve"><value>Ilmoita poikkeamasta</value></data>
+  <data name="RegisterSample" xml:space="preserve"><value>Kirjaa näyte</value></data>
+  <data name="SampleLocation" xml:space="preserve"><value>Näytteenottopaikka / maa-ainesalue</value></data>
+  <data name="SampleSiteA" xml:space="preserve"><value>Näytteenottopaikka A (esimerkki)</value></data>
+  <data name="SampleSiteB" xml:space="preserve"><value>Näytteenottopaikka B (esimerkki)</value></data>
+  <data name="SampleReference" xml:space="preserve"><value>Näytteenottotunnus</value></data>
+  <data name="EnterReference" xml:space="preserve"><value>Anna tunnus</value></data>
+  <data name="SampleRequirement" xml:space="preserve"><value>Näytteenottovaatimus</value></data>
+  <data name="OtherRequirement" xml:space="preserve"><value>Muu</value></data>
+  <data name="Notes" xml:space="preserve"><value>Muistiinpanot</value></data>
+  <data name="SaveSample" xml:space="preserve"><value>Tallenna näyte</value></data>
+  <data name="RegisterAnalysis" xml:space="preserve"><value>Kirjaa analyysitulos</value></data>
+  <data name="SamplePreview" xml:space="preserve"><value>Vain esikatselu — näytteitä ei vielä tallenneta.</value></data>
+  <data name="Feature.DriverWorkspace" xml:space="preserve"><value>Kuljetus</value></data>
+  <data name="Description.DriverWorkspace" xml:space="preserve"><value>Nouto, toimitus ja poikkeamat</value></data>
+  <data name="Feature.Orders" xml:space="preserve"><value>Kuljetustilaukset</value></data>
+  <data name="Description.Orders" xml:space="preserve"><value>Kuljetusten suunnittelu ja osoittaminen</value></data>
+  <data name="Feature.Facilities" xml:space="preserve"><value>Laitokset</value></data>
+  <data name="Description.Facilities" xml:space="preserve"><value>Laitosrekisteri ja yleiskatsaukset</value></data>
+  <data name="Feature.Zones" xml:space="preserve"><value>Alueet</value></data>
+  <data name="Description.Zones" xml:space="preserve"><value>Ruudukko, rajat ja varastointikapasiteetti</value></data>
+  <data name="Feature.PickupSites" xml:space="preserve"><value>Lähtöpaikat</value></data>
+  <data name="Description.PickupSites" xml:space="preserve"><value>Lähtöpaikat ja noutoalueet</value></data>
+  <data name="Feature.Inventory" xml:space="preserve"><value>Varasto</value></data>
+  <data name="Description.Inventory" xml:space="preserve"><value>Kasat, vastaanotto, otto ja siirto</value></data>
+  <data name="Feature.Traceability" xml:space="preserve"><value>Jäljitettävyys</value></data>
+  <data name="Description.Traceability" xml:space="preserve"><value>Materiaalin alkuperä ja siirrot</value></data>
+  <data name="Feature.Measurements" xml:space="preserve"><value>Mittaukset</value></data>
+  <data name="Description.Measurements" xml:space="preserve"><value>Mittausmenetelmät, epävarmuus ja tarkistusmittaukset</value></data>
+  <data name="Feature.Sampling" xml:space="preserve"><value>Näytteenotto</value></data>
+  <data name="Description.Sampling" xml:space="preserve"><value>Näytteenottopaikat, näytteet ja analyysitulokset</value></data>
+  <data name="Feature.Approvals" xml:space="preserve"><value>Hyväksynnät</value></data>
+  <data name="Description.Approvals" xml:space="preserve"><value>Tarkastukset ja päätökset</value></data>
+  <data name="Feature.Treatment" xml:space="preserve"><value>Käsittely</value></data>
+  <data name="Description.Treatment" xml:space="preserve"><value>Jalostus ja kierrätys</value></data>
+  <data name="Feature.Needs" xml:space="preserve"><value>Tarpeet</value></data>
+  <data name="Description.Needs" xml:space="preserve"><value>Projektien tarpeet ja uudelleenkäyttö</value></data>
+  <data name="Feature.WasteLimits" xml:space="preserve"><value>Jätteet ja raja-arvot</value></data>
+  <data name="Description.WasteLimits" xml:space="preserve"><value>Jätekoodit ja määrärajoitukset</value></data>
+  <data name="Feature.Prices" xml:space="preserve"><value>Materiaaliarvot</value></data>
+  <data name="Description.Prices" xml:space="preserve"><value>Hintarekisteri ja arvioidut materiaaliarvot</value></data>
+  <data name="Feature.Statistics" xml:space="preserve"><value>Tilastot</value></data>
+  <data name="Description.Statistics" xml:space="preserve"><value>Materiaalivirrat, arvo ja arvioidut säästöt</value></data>
+  <data name="Feature.Reports" xml:space="preserve"><value>Raportit</value></data>
+  <data name="Description.Reports" xml:space="preserve"><value>Aineistot, tulostus ja PDF-vienti</value></data>
+  <data name="Feature.Configuration" xml:space="preserve"><value>Järjestelmäasetukset</value></data>
+  <data name="Description.Configuration" xml:space="preserve"><value>Ota toimintoja käyttöön ja hallitse rekistereitä</value></data>
+  <data name="Feature.Users" xml:space="preserve"><value>Käyttöoikeudet</value></data>
+  <data name="Description.Users" xml:space="preserve"><value>Roolit ja tuleva tunnistusintegraatio</value></data>
+  <data name="Feature.Audit" xml:space="preserve"><value>Tapahtumaloki</value></data>
+  <data name="Description.Audit" xml:space="preserve"><value>Haettava tarkastushistoria</value></data>
+</root>

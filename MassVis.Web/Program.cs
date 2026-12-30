@@ -8,6 +8,7 @@ using MassVis.Business.Services;
 using MassVis.Data.Interfaces;
 using MassVis.Data.Repositories;
 using MassVis.Web.Security;
+using MassVis.Web.Localization;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -23,6 +24,8 @@ builder.Services.AddSingleton<IConfigurationRepository, PreviewConfigurationRepo
 builder.Services.AddSingleton<IAuditService, AuditService>();
 builder.Services.AddSingleton<IConfigurationService, ConfigurationService>();
 builder.Services.AddScoped<ViewAuditFilter>();
+builder.Services.AddSingleton<UserPreferencesService>();
+builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
 
 builder.Services.AddControllersWithViews(options =>
 {
@@ -62,6 +65,14 @@ app.Use(async (context, next) =>
 app.UseStaticFiles();
 app.UseRouting();
 app.UseAuthentication();
+// Keep operational number/unit formatting Swedish for this development iteration.
+// Localize the interface per authenticated actor without changing domain data.
+app.Use(async (context, next) =>
+{
+    var preferences = context.RequestServices.GetRequiredService<UserPreferencesService>();
+    CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(preferences.Get(context.User.GetActor()?.UserId).Language);
+    await next();
+});
 app.UseAuthorization();
 app.MapControllerRoute(name: "default", pattern: "{controller=Home}/{action=Index}/{id?}");
 app.Run();

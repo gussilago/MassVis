@@ -1,19 +1,20 @@
 @{
-    ViewData["Title"] = "Transport";
+    ViewData["Title"] = T["Feature.DriverWorkspace"];
+    ViewData["LocalizedContent"] = true;
 }
 <section class="field-workspace">
-    <h1>Dagens transportuppdrag</h1>
+    <h1>@T["TodayTransport"]</h1>
     <div class="card task-card">
-        <span class="eyebrow">Exempeluppdrag</span>
-        <h2>Transport av jordmassor</h2>
-        <div class="route-stop"><span class="stop-dot"></span><div><small>Hämtning</small><strong>Arbetsplats A</strong></div></div>
-        <div class="route-stop"><span class="stop-dot destination"></span><div><small>Leverans</small><strong>Anläggning B</strong></div></div>
+        <span class="eyebrow">@T["ExampleJob"]</span>
+        <h2>@T["SoilTransport"]</h2>
+        <div class="route-stop"><span class="stop-dot"></span><div><small>@T["Pickup"]</small><strong>@T["WorksiteA"]</strong></div></div>
+        <div class="route-stop"><span class="stop-dot destination"></span><div><small>@T["Delivery"]</small><strong>@T["FacilityB"]</strong></div></div>
     </div>
-    <a class="button primary field-action" asp-action="Pickup"><span class="field-symbol" aria-hidden="true">↑</span><span>Registrera hämtning</span></a>
-    <a class="button primary field-action" asp-action="Delivery"><span class="field-symbol" aria-hidden="true">↓</span><span>Registrera leverans</span></a>
-    <a class="button secondary field-action" asp-action="Scan"><span class="field-symbol" aria-hidden="true">▦</span><span>Skanna QR-kod / platskod</span></a>
+    <a class="button primary field-action" asp-action="Pickup"><span class="field-symbol" aria-hidden="true">↑</span><span>@T["RegisterPickup"]</span></a>
+    <a class="button primary field-action" asp-action="Delivery"><span class="field-symbol" aria-hidden="true">↓</span><span>@T["RegisterDelivery"]</span></a>
+    <a class="button secondary field-action" asp-action="Scan"><span class="field-symbol" aria-hidden="true">▦</span><span>@T["ScanCode"]</span></a>
     <div class="field-links">
-        <a class="button secondary field-action" asp-action="Measurement"><span class="field-symbol" aria-hidden="true">+</span><span>Lägg till mätning</span></a>
-        <a class="button danger field-action" asp-action="Deviation"><span class="field-symbol" aria-hidden="true">!</span><span>Rapportera avvikelse</span></a>
+        <a class="button secondary field-action" asp-action="Measurement"><span class="field-symbol" aria-hidden="true">+</span><span>@T["AddMeasurement"]</span></a>
+        <a class="button danger field-action" asp-action="Deviation"><span class="field-symbol" aria-hidden="true">!</span><span>@T["ReportDeviation"]</span></a>
     </div>
 </section>

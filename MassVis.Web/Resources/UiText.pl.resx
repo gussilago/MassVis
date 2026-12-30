@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SkipContent" xml:space="preserve"><value>Przejdź do treści</value></data>
+  <data name="Preview" xml:space="preserve"><value>Podgląd lokalny</value></data>
+  <data name="SwitchRole" xml:space="preserve"><value>Zmień rolę</value></data>
+  <data name="PageNavigation" xml:space="preserve"><value>Nawigacja po stronach</value></data>
+  <data name="BackLabel" xml:space="preserve"><value>Wstecz w MassVis</value></data>
+  <data name="Back" xml:space="preserve"><value>Wstecz</value></data>
+  <data name="ForwardLabel" xml:space="preserve"><value>Dalej w MassVis</value></data>
+  <data name="Forward" xml:space="preserve"><value>Dalej</value></data>
+  <data name="OpenMenu" xml:space="preserve"><value>Otwórz menu</value></data>
+  <data name="CloseMenu" xml:space="preserve"><value>Zamknij menu</value></data>
+  <data name="Menu" xml:space="preserve"><value>Menu</value></data>
+  <data name="Close" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="MainMenu" xml:space="preserve"><value>Menu główne</value></data>
+  <data name="Overview" xml:space="preserve"><value>Przegląd</value></data>
+  <data name="ExitPreview" xml:space="preserve"><value>Zakończ podgląd</value></data>
+  <data name="Personal" xml:space="preserve"><value>Osobiste</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Moje ustawienia</value></data>
+  <data name="PreferencesSaved" xml:space="preserve"><value>Ustawienia zapisane.</value></data>
+  <data name="Language" xml:space="preserve"><value>Język</value></data>
+  <data name="InterfaceLanguage" xml:space="preserve"><value>Język interfejsu</value></data>
+  <data name="TranslationNotice" xml:space="preserve"><value>Tłumaczenia są wersjami roboczymi. Strony, które nie zostały jeszcze przetłumaczone, są wyświetlane po szwedzku.</value></data>
+  <data name="PlannedLanguages" xml:space="preserve"><value>Planowane języki i odmiany</value></data>
+  <data name="Accessibility" xml:space="preserve"><value>Dostępność</value></data>
+  <data name="ColourMode" xml:space="preserve"><value>Tryb kolorów</value></data>
+  <data name="StandardColours" xml:space="preserve"><value>Kolory standardowe</value></data>
+  <data name="HighContrast" xml:space="preserve"><value>Wysoki kontrast – status niezależny od koloru</value></data>
+  <data name="ContrastDescription" xml:space="preserve"><value>W obu trybach status jest oznaczony tekstem i symbolami. Wysoki kontrast dodatkowo zastępuje czerwień i zieleń wyraźnymi obramowaniami.</value></data>
+  <data name="StatusSamples" xml:space="preserve"><value>Przykłady statusu</value></data>
+  <data name="Complete" xml:space="preserve"><value>Gotowe</value></data>
+  <data name="Attention" xml:space="preserve"><value>Uwaga</value></data>
+  <data name="Deviation" xml:space="preserve"><value>Nieprawidłowość</value></data>
+  <data name="SavePreferences" xml:space="preserve"><value>Zapisz ustawienia</value></data>
+  <data name="PreviewStorage" xml:space="preserve"><value>Ustawienia dotyczą Twojej roli demonstracyjnej do ponownego uruchomienia systemu.</value></data>
+  <data name="UntranslatedPage" xml:space="preserve"><value>Ta strona jest obecnie wyświetlana po szwedzku.</value></data>
+  <data name="DevelopmentFooter" xml:space="preserve"><value>Wersja rozwojowa · Tylko dane testowe</value></data>
+  <data name="Role.Driver" xml:space="preserve"><value>Kierowca</value></data>
+  <data name="Role.Sampler" xml:space="preserve"><value>Osoba pobierająca próbki</value></data>
+  <data name="Role.FacilityManager" xml:space="preserve"><value>Kierownik obiektu</value></data>
+  <data name="Role.ReportViewer" xml:space="preserve"><value>Odbiorca raportów</value></data>
+  <data name="Role.Administrator" xml:space="preserve"><value>Administrator</value></data>
+  <data name="Group.Arbete" xml:space="preserve"><value>Praca</value></data>
+  <data name="Group.Material" xml:space="preserve"><value>Materiały</value></data>
+  <data name="Group.Uppföljning" xml:space="preserve"><value>Monitorowanie</value></data>
+  <data name="Group.Administration" xml:space="preserve"><value>Administracja</value></data>
+  <data name="ManageFeatures" xml:space="preserve"><value>Zarządzaj funkcjami</value></data>
+  <data name="KeyFigures" xml:space="preserve"><value>Kluczowe wskaźniki</value></data>
+  <data name="StockMaterial" xml:space="preserve"><value>Materiał na stanie</value></data>
+  <data name="StockValue" xml:space="preserve"><value>Szacunkowa wartość zapasów</value></data>
+  <data name="ReuseYear" xml:space="preserve"><value>Ponowne wykorzystanie w tym roku</value></data>
+  <data name="EstimatedSavings" xml:space="preserve"><value>Szacunkowe oszczędności</value></data>
+  <data name="Workspaces" xml:space="preserve"><value>Obszary robocze</value></data>
+  <data name="NoWorkspaces" xml:space="preserve"><value>Brak aktywnych obszarów roboczych dla tej roli.</value></data>
+  <data name="TodayTransport" xml:space="preserve"><value>Dzisiejsze zlecenia transportowe</value></data>
+  <data name="ExampleJob" xml:space="preserve"><value>Przykładowe zlecenie</value></data>
+  <data name="SoilTransport" xml:space="preserve"><value>Transport mas ziemnych</value></data>
+  <data name="Pickup" xml:space="preserve"><value>Odbiór</value></data>
+  <data name="WorksiteA" xml:space="preserve"><value>Miejsce pracy A</value></data>
+  <data name="Delivery" xml:space="preserve"><value>Dostawa</value></data>
+  <data name="FacilityB" xml:space="preserve"><value>Obiekt B</value></data>
+  <data name="RegisterPickup" xml:space="preserve"><value>Zarejestruj odbiór</value></data>
+  <data name="RegisterDelivery" xml:space="preserve"><value>Zarejestruj dostawę</value></data>
+  <data name="ScanCode" xml:space="preserve"><value>Zeskanuj kod QR / kod lokalizacji</value></data>
+  <data name="AddMeasurement" xml:space="preserve"><value>Dodaj pomiar</value></data>
+  <data name="ReportDeviation" xml:space="preserve"><value>Zgłoś nieprawidłowość</value></data>
+  <data name="RegisterSample" xml:space="preserve"><value>Zarejestruj próbkę</value></data>
+  <data name="SampleLocation" xml:space="preserve"><value>Miejsce pobrania próbki / strefa gruntu</value></data>
+  <data name="SampleSiteA" xml:space="preserve"><value>Miejsce pobrania A (przykład)</value></data>
+  <data name="SampleSiteB" xml:space="preserve"><value>Miejsce pobrania B (przykład)</value></data>
+  <data name="SampleReference" xml:space="preserve"><value>Identyfikator próbki</value></data>
+  <data name="EnterReference" xml:space="preserve"><value>Wprowadź identyfikator</value></data>
+  <data name="SampleRequirement" xml:space="preserve"><value>Wymaganie dotyczące próbki</value></data>
+  <data name="OtherRequirement" xml:space="preserve"><value>Inne</value></data>
+  <data name="Notes" xml:space="preserve"><value>Uwagi</value></data>
+  <data name="SaveSample" xml:space="preserve"><value>Zapisz próbkę</value></data>
+  <data name="RegisterAnalysis" xml:space="preserve"><value>Zarejestruj wynik analizy</value></data>
+  <data name="SamplePreview" xml:space="preserve"><value>Tylko podgląd — próbki nie są jeszcze zapisywane.</value></data>
+  <data name="Feature.DriverWorkspace" xml:space="preserve"><value>Transport</value></data>
+  <data name="Description.DriverWorkspace" xml:space="preserve"><value>Odbiór, dostawa i nieprawidłowości</value></data>
+  <data name="Feature.Orders" xml:space="preserve"><value>Zlecenia transportowe</value></data>
+  <data name="Description.Orders" xml:space="preserve"><value>Planowanie i przydzielanie transportów</value></data>
+  <data name="Feature.Facilities" xml:space="preserve"><value>Obiekty</value></data>
+  <data name="Description.Facilities" xml:space="preserve"><value>Rejestr i przegląd obiektów</value></data>
+  <data name="Feature.Zones" xml:space="preserve"><value>Strefy</value></data>
+  <data name="Description.Zones" xml:space="preserve"><value>Siatka, granice i pojemność magazynowa</value></data>
+  <data name="Feature.PickupSites" xml:space="preserve"><value>Miejsca pochodzenia</value></data>
+  <data name="Description.PickupSites" xml:space="preserve"><value>Miejsca pochodzenia i strefy odbioru</value></data>
+  <data name="Feature.Inventory" xml:space="preserve"><value>Zapasy</value></data>
+  <data name="Description.Inventory" xml:space="preserve"><value>Pryzmy, przyjęcia, wydania i przesunięcia</value></data>
+  <data name="Feature.Traceability" xml:space="preserve"><value>Identyfikowalność</value></data>
+  <data name="Description.Traceability" xml:space="preserve"><value>Pochodzenie i przemieszczanie materiału</value></data>
+  <data name="Feature.Measurements" xml:space="preserve"><value>Pomiary</value></data>
+  <data name="Description.Measurements" xml:space="preserve"><value>Metody pomiaru, niepewność i pomiary kontrolne</value></data>
+  <data name="Feature.Sampling" xml:space="preserve"><value>Pobieranie próbek</value></data>
+  <data name="Description.Sampling" xml:space="preserve"><value>Miejsca pobrania, próbki i wyniki analiz</value></data>
+  <data name="Feature.Approvals" xml:space="preserve"><value>Zatwierdzenia</value></data>
+  <data name="Description.Approvals" xml:space="preserve"><value>Kontrole i decyzje</value></data>
+  <data name="Feature.Treatment" xml:space="preserve"><value>Przetwarzanie</value></data>
+  <data name="Description.Treatment" xml:space="preserve"><value>Obróbka i recykling</value></data>
+  <data name="Feature.Needs" xml:space="preserve"><value>Zapotrzebowanie</value></data>
+  <data name="Description.Needs" xml:space="preserve"><value>Zapotrzebowanie projektów i ponowne wykorzystanie</value></data>
+  <data name="Feature.WasteLimits" xml:space="preserve"><value>Odpady i wartości graniczne</value></data>
+  <data name="Description.WasteLimits" xml:space="preserve"><value>Kody odpadów i limity ilościowe</value></data>
+  <data name="Feature.Prices" xml:space="preserve"><value>Wartości materiałów</value></data>
+  <data name="Description.Prices" xml:space="preserve"><value>Rejestr cen i szacunkowe wartości materiałów</value></data>
+  <data name="Feature.Statistics" xml:space="preserve"><value>Statystyki</value></data>
+  <data name="Description.Statistics" xml:space="preserve"><value>Przepływy materiałów, wartość i szacunkowe oszczędności</value></data>
+  <data name="Feature.Reports" xml:space="preserve"><value>Raporty</value></data>
+  <data name="Description.Reports" xml:space="preserve"><value>Dokumentacja, druk i eksport PDF</value></data>
+  <data name="Feature.Configuration" xml:space="preserve"><value>Ustawienia systemu</value></data>
+  <data name="Description.Configuration" xml:space="preserve"><value>Włącz funkcje i zarządzaj rejestrami</value></data>
+  <data name="Feature.Users" xml:space="preserve"><value>Uprawnienia</value></data>
+  <data name="Description.Users" xml:space="preserve"><value>Role i przyszła integracja tożsamości</value></data>
+  <data name="Feature.Audit" xml:space="preserve"><value>Dziennik aktywności</value></data>
+  <data name="Description.Audit" xml:space="preserve"><value>Przeszukiwalna historia audytu</value></data>
+</root>

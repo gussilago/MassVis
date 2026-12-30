@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="SkipContent" xml:space="preserve"><value>Hoppa till innehåll</value></data>
+  <data name="Preview" xml:space="preserve"><value>Lokal förhandsvisning</value></data>
+  <data name="SwitchRole" xml:space="preserve"><value>Byt roll</value></data>
+  <data name="PageNavigation" xml:space="preserve"><value>Sidnavigering</value></data>
+  <data name="BackLabel" xml:space="preserve"><value>Tillbaka i MassVis</value></data>
+  <data name="Back" xml:space="preserve"><value>Tillbaka</value></data>
+  <data name="ForwardLabel" xml:space="preserve"><value>Framåt i MassVis</value></data>
+  <data name="Forward" xml:space="preserve"><value>Framåt</value></data>
+  <data name="OpenMenu" xml:space="preserve"><value>Öppna meny</value></data>
+  <data name="CloseMenu" xml:space="preserve"><value>Stäng meny</value></data>
+  <data name="Menu" xml:space="preserve"><value>Meny</value></data>
+  <data name="Close" xml:space="preserve"><value>Stäng</value></data>
+  <data name="MainMenu" xml:space="preserve"><value>Huvudmeny</value></data>
+  <data name="Overview" xml:space="preserve"><value>Översikt</value></data>
+  <data name="ExitPreview" xml:space="preserve"><value>Avsluta förhandsvisning</value></data>
+  <data name="Personal" xml:space="preserve"><value>Personligt</value></data>
+  <data name="Preferences" xml:space="preserve"><value>Mina inställningar</value></data>
+  <data name="PreferencesSaved" xml:space="preserve"><value>Inställningarna har sparats.</value></data>
+  <data name="Language" xml:space="preserve"><value>Språk</value></data>
+  <data name="InterfaceLanguage" xml:space="preserve"><value>Visningsspråk</value></data>
+  <data name="TranslationNotice" xml:space="preserve"><value>Översättningarna är utkast för förhandsvisningen. Sidor som ännu inte översatts visas på svenska.</value></data>
+  <data name="PlannedLanguages" xml:space="preserve"><value>Planerade språk och varieteter</value></data>
+  <data name="Accessibility" xml:space="preserve"><value>Tillgänglighet</value></data>
+  <data name="ColourMode" xml:space="preserve"><value>Färgläge</value></data>
+  <data name="StandardColours" xml:space="preserve"><value>Standardfärger</value></data>
+  <data name="HighContrast" xml:space="preserve"><value>Hög kontrast – färgoberoende status</value></data>
+  <data name="ContrastDescription" xml:space="preserve"><value>Status visas med text och symboler i båda lägena. Hög kontrast använder dessutom tydliga kantlinjer i stället för rött och grönt.</value></data>
+  <data name="StatusSamples" xml:space="preserve"><value>Exempel på status</value></data>
+  <data name="Complete" xml:space="preserve"><value>Klart</value></data>
+  <data name="Attention" xml:space="preserve"><value>Observera</value></data>
+  <data name="Deviation" xml:space="preserve"><value>Avvikelse</value></data>
+  <data name="SavePreferences" xml:space="preserve"><value>Spara inställningar</value></data>
+  <data name="PreviewStorage" xml:space="preserve"><value>Inställningarna gäller din demoroll tills systemet startas om.</value></data>
+  <data name="UntranslatedPage" xml:space="preserve"><value>Denna sida visas tills vidare på svenska.</value></data>
+  <data name="DevelopmentFooter" xml:space="preserve"><value>Utvecklingsversion · Endast testdata</value></data>
+  <data name="Role.Driver" xml:space="preserve"><value>Transportör</value></data>
+  <data name="Role.Sampler" xml:space="preserve"><value>Provtagare</value></data>
+  <data name="Role.FacilityManager" xml:space="preserve"><value>Anläggningsansvarig</value></data>
+  <data name="Role.ReportViewer" xml:space="preserve"><value>Rapportläsare</value></data>
+  <data name="Role.Administrator" xml:space="preserve"><value>Administratör</value></data>
+  <data name="Group.Arbete" xml:space="preserve"><value>Arbete</value></data>
+  <data name="Group.Material" xml:space="preserve"><value>Material</value></data>
+  <data name="Group.Uppföljning" xml:space="preserve"><value>Uppföljning</value></data>
+  <data name="Group.Administration" xml:space="preserve"><value>Administration</value></data>
+  <data name="ManageFeatures" xml:space="preserve"><value>Hantera funktioner</value></data>
+  <data name="KeyFigures" xml:space="preserve"><value>Nyckeltal</value></data>
+  <data name="StockMaterial" xml:space="preserve"><value>Material i lager</value></data>
+  <data name="StockValue" xml:space="preserve"><value>Beräknat lagervärde</value></data>
+  <data name="ReuseYear" xml:space="preserve"><value>Återanvändning i år</value></data>
+  <data name="EstimatedSavings" xml:space="preserve"><value>Beräknad besparing</value></data>
+  <data name="Workspaces" xml:space="preserve"><value>Arbetsytor</value></data>
+  <data name="NoWorkspaces" xml:space="preserve"><value>Inga aktiva arbetsytor för denna roll.</value></data>
+  <data name="TodayTransport" xml:space="preserve"><value>Dagens transportuppdrag</value></data>
+  <data name="ExampleJob" xml:space="preserve"><value>Exempeluppdrag</value></data>
+  <data name="SoilTransport" xml:space="preserve"><value>Transport av jordmassor</value></data>
+  <data name="Pickup" xml:space="preserve"><value>Hämtning</value></data>
+  <data name="WorksiteA" xml:space="preserve"><value>Arbetsplats A</value></data>
+  <data name="Delivery" xml:space="preserve"><value>Leverans</value></data>
+  <data name="FacilityB" xml:space="preserve"><value>Anläggning B</value></data>
+  <data name="RegisterPickup" xml:space="preserve"><value>Registrera hämtning</value></data>
+  <data name="RegisterDelivery" xml:space="preserve"><value>Registrera leverans</value></data>
+  <data name="ScanCode" xml:space="preserve"><value>Skanna QR-kod / platskod</value></data>
+  <data name="AddMeasurement" xml:space="preserve"><value>Lägg till mätning</value></data>
+  <data name="ReportDeviation" xml:space="preserve"><value>Rapportera avvikelse</value></data>
+  <data name="RegisterSample" xml:space="preserve"><value>Registrera prov</value></data>
+  <data name="SampleLocation" xml:space="preserve"><value>Provplats / jordzon</value></data>
+  <data name="SampleSiteA" xml:space="preserve"><value>Provplats A (exempel)</value></data>
+  <data name="SampleSiteB" xml:space="preserve"><value>Provplats B (exempel)</value></data>
+  <data name="SampleReference" xml:space="preserve"><value>Provtagningsreferens</value></data>
+  <data name="EnterReference" xml:space="preserve"><value>Ange referens</value></data>
+  <data name="SampleRequirement" xml:space="preserve"><value>Provkrav</value></data>
+  <data name="OtherRequirement" xml:space="preserve"><value>Annat</value></data>
+  <data name="Notes" xml:space="preserve"><value>Anteckningar</value></data>
+  <data name="SaveSample" xml:space="preserve"><value>Spara prov</value></data>
+  <data name="RegisterAnalysis" xml:space="preserve"><value>Registrera analysresultat</value></data>
+  <data name="SamplePreview" xml:space="preserve"><value>Exempelvyer — inga prov lagras ännu.</value></data>
+  <data name="Feature.DriverWorkspace" xml:space="preserve"><value>Transport</value></data>
+  <data name="Description.DriverWorkspace" xml:space="preserve"><value>Hämtning, leverans och avvikelser</value></data>
+  <data name="Feature.Orders" xml:space="preserve"><value>Transportorder</value></data>
+  <data name="Description.Orders" xml:space="preserve"><value>Planering och tilldelning av transporter</value></data>
+  <data name="Feature.Facilities" xml:space="preserve"><value>Anläggningar</value></data>
+  <data name="Description.Facilities" xml:space="preserve"><value>Anläggningsregister och översikter</value></data>
+  <data name="Feature.Zones" xml:space="preserve"><value>Zoner</value></data>
+  <data name="Description.Zones" xml:space="preserve"><value>Rutnät, gränser och lagringskapacitet</value></data>
+  <data name="Feature.PickupSites" xml:space="preserve"><value>Ursprungsplatser</value></data>
+  <data name="Description.PickupSites" xml:space="preserve"><value>Ursprungsplatser och hämtningszoner</value></data>
+  <data name="Feature.Inventory" xml:space="preserve"><value>Lager</value></data>
+  <data name="Description.Inventory" xml:space="preserve"><value>Högar, inleverans, uttag och flytt</value></data>
+  <data name="Feature.Traceability" xml:space="preserve"><value>Spårbarhet</value></data>
+  <data name="Description.Traceability" xml:space="preserve"><value>Materialets ursprung och rörelser</value></data>
+  <data name="Feature.Measurements" xml:space="preserve"><value>Mätningar</value></data>
+  <data name="Description.Measurements" xml:space="preserve"><value>Mätmetoder, osäkerhet och kontrollmätning</value></data>
+  <data name="Feature.Sampling" xml:space="preserve"><value>Provtagning</value></data>
+  <data name="Description.Sampling" xml:space="preserve"><value>Provplatser, prov och analysresultat</value></data>
+  <data name="Feature.Approvals" xml:space="preserve"><value>Attestering</value></data>
+  <data name="Description.Approvals" xml:space="preserve"><value>Kontroll och beslut</value></data>
+  <data name="Feature.Treatment" xml:space="preserve"><value>Behandling</value></data>
+  <data name="Description.Treatment" xml:space="preserve"><value>Bearbetning och återvinning</value></data>
+  <data name="Feature.Needs" xml:space="preserve"><value>Behov</value></data>
+  <data name="Description.Needs" xml:space="preserve"><value>Projektbehov och återanvändning</value></data>
+  <data name="Feature.WasteLimits" xml:space="preserve"><value>Avfall och gränsvärden</value></data>
+  <data name="Description.WasteLimits" xml:space="preserve"><value>Avfallskoder och mängdgränser</value></data>
+  <data name="Feature.Prices" xml:space="preserve"><value>Materialvärden</value></data>
+  <data name="Description.Prices" xml:space="preserve"><value>Prisregister och uppskattade materialvärden</value></data>
+  <data name="Feature.Statistics" xml:space="preserve"><value>Statistik</value></data>
+  <data name="Description.Statistics" xml:space="preserve"><value>Materialflöden, värde och beräknade besparingar</value></data>
+  <data name="Feature.Reports" xml:space="preserve"><value>Rapporter</value></data>
+  <data name="Description.Reports" xml:space="preserve"><value>Underlag, utskrift och PDF-export</value></data>
+  <data name="Feature.Configuration" xml:space="preserve"><value>Inställningar</value></data>
+  <data name="Description.Configuration" xml:space="preserve"><value>Aktivera funktioner och hantera register</value></data>
+  <data name="Feature.Users" xml:space="preserve"><value>Behörigheter</value></data>
+  <data name="Description.Users" xml:space="preserve"><value>Roller och framtida identitetskoppling</value></data>
+  <data name="Feature.Audit" xml:space="preserve"><value>Aktivitetslogg</value></data>
+  <data name="Description.Audit" xml:space="preserve"><value>Sökbar revisionshistorik</value></data>
+</root>

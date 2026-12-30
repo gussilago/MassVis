@@ -1,18 +1,19 @@
 @{
-    ViewData["Title"] = "Provtagning";
+    ViewData["Title"] = T["Feature.Sampling"];
+    ViewData["LocalizedContent"] = true;
 }
 <section class="field-workspace">
-    <h1>Provtagning</h1>
+    <h1>@T["Feature.Sampling"]</h1>
     <div class="card form-stack">
-        <h2>Registrera prov</h2>
-        <label for="zone">Provplats / jordzon</label>
-        <select id="zone"><option>Provplats A (exempel)</option><option>Provplats B (exempel)</option></select>
-        <label for="reference">Provtagningsreferens</label><input id="reference" placeholder="Ange referens" />
-        <label for="sampleClass">Provkrav</label>
-        <select id="sampleClass">@foreach(var requirement in Enum.GetValues<SamplingClass>()) { <option>@requirement</option> }</select>
-        <label for="notes">Anteckningar</label><textarea id="notes" rows="3"></textarea>
-        <button class="button affirmative field-action" disabled><span class="field-symbol" aria-hidden="true">✓</span><span>Spara prov</span></button>
-        <a class="button secondary" asp-action="Result">Registrera analysresultat</a>
-        <small>Exempelvyer — inga prov lagras ännu.</small>
+        <h2>@T["RegisterSample"]</h2>
+        <label for="zone">@T["SampleLocation"]</label>
+        <select id="zone"><option>@T["SampleSiteA"]</option><option>@T["SampleSiteB"]</option></select>
+        <label for="reference">@T["SampleReference"]</label><input id="reference" placeholder="@T["EnterReference"]" />
+        <label for="sampleClass">@T["SampleRequirement"]</label>
+        <select id="sampleClass">@foreach(var requirement in Enum.GetValues<SamplingClass>()) { <option value="@requirement">@(requirement == SamplingClass.Other ? T["OtherRequirement"].Value : requirement.ToString())</option> }</select>
+        <label for="notes">@T["Notes"]</label><textarea id="notes" rows="3"></textarea>
+        <button class="button affirmative field-action" disabled><span class="field-symbol" aria-hidden="true">✓</span><span>@T["SaveSample"]</span></button>
+        <a class="button secondary" asp-action="Result">@T["RegisterAnalysis"]</a>
+        <small>@T["SamplePreview"]</small>
     </div>
 </section>

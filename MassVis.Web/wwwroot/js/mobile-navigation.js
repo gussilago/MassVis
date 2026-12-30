@@ -94,8 +94,8 @@
         const expanded = Boolean(open && mobile.matches);
         root.dataset.mobileMenu = expanded ? "open" : "closed";
         menuButton.setAttribute("aria-expanded", String(expanded));
-        menuButton.setAttribute("aria-label", expanded ? "Stäng meny" : "Öppna meny");
-        menuLabel.textContent = expanded ? "Stäng" : "Meny";
+        menuButton.setAttribute("aria-label", expanded ? menuButton.dataset.closeLabel : menuButton.dataset.openLabel);
+        menuLabel.textContent = expanded ? menuButton.dataset.closeText : menuButton.dataset.menuText;
         measureHeader();
 
         if (expanded) {
