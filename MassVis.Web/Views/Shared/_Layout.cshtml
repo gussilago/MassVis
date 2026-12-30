@@ -16,32 +16,45 @@
 </head>
 <body>
     <a class="skip-link" href="#content">Hoppa till innehåll</a>
-    <header class="topbar">
+    <header id="app-header" class="app-header">
+    <div class="topbar">
         <a class="brand" asp-controller="Home" asp-action="Index"><span class="brand-mark" aria-hidden="true">M</span> MassVis</a>
         <span class="preview-label">Lokal förhandsvisning</span>
         @if (actor is not null)
         {
             <a class="role-link" asp-controller="Preview" asp-action="Index">@Navigation.RoleName(actor.Role) <span>Byt roll</span></a>
         }
+    </div>
+    @if (actor is not null)
+    {
+        <nav class="mobile-navigation" aria-label="Sidnavigering">
+            <button type="button" class="navigation-control" id="app-back" aria-label="Tillbaka i MassVis" disabled>
+                <span class="navigation-arrow" aria-hidden="true">←</span><span>Tillbaka</span>
+            </button>
+            <button type="button" class="navigation-control" id="app-forward" aria-label="Framåt i MassVis" disabled>
+                <span class="navigation-arrow" aria-hidden="true">→</span><span>Framåt</span>
+            </button>
+            <button type="button" class="navigation-control menu-control" id="app-menu-toggle" aria-label="Öppna meny" aria-controls="app-menu" aria-expanded="false">
+                <span class="hamburger" aria-hidden="true"><i></i><i></i><i></i></span><span id="app-menu-label">Meny</span>
+            </button>
+        </nav>
+    }
     </header>
     <div class="shell @(actor is null ? "no-nav" : actor.Role is UserRole.Driver or UserRole.Sampler ? "field-shell" : "")">
         @if (actor is not null)
         {
-            <aside class="sidebar">
-                <details open>
-                    <summary>Meny</summary>
+            <aside class="sidebar" id="app-menu">
                     <nav aria-label="Huvudmeny">
-                        <a class="nav-link @(controller == "Home" ? "current" : "")" asp-controller="Home" asp-action="Index">Översikt</a>
+                        <a class="nav-link @(controller == "Home" ? "current" : "")" aria-current="@(controller == "Home" ? "page" : null)" asp-controller="Home" asp-action="Index">Översikt</a>
                         @foreach (var group in items.GroupBy(x => x.Group))
                         {
                             <div class="nav-heading">@group.Key</div>
                             @foreach (var item in group)
                             {
-                                <a class="nav-link @(controller == item.Controller ? "current" : "")" asp-controller="@item.Controller" asp-action="Index">@item.Definition.Name</a>
+                                <a class="nav-link @(controller == item.Controller ? "current" : "")" aria-current="@(controller == item.Controller ? "page" : null)" asp-controller="@item.Controller" asp-action="Index">@item.Definition.Name</a>
                             }
                         }
                     </nav>
-                </details>
                 <form asp-controller="Preview" asp-action="Exit" method="post">
                     <button class="button secondary" type="submit">Avsluta förhandsvisning</button>
                 </form>
@@ -54,5 +67,9 @@
         </main>
     </div>
     <footer>MassVis · Utvecklingsversion · Endast testdata</footer>
+    @if (actor is not null)
+    {
+        <script src="~/js/mobile-navigation.js" asp-append-version="true" defer></script>
+    }
 </body>
 </html>

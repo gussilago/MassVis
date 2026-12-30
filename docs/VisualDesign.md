@@ -14,3 +14,7 @@ Driver and sampler views use uppercase labels and task information, large contro
 Administrative views retain the same palette and geometry with quieter density and normal-case text. Do not add ornamental illustrations or cute icons. Use straightforward field-tested pictograms.
 
 Green completion controls are currently deliberately disabled on unimplemented operational forms. This document describes the visual convention, not a claim that the workflows are operational.
+
+## Mobile navigation
+
+Use one responsive interface for mobile browsers and devices, rather than user-agent detection or separate Android/iOS applications. After selecting a role (and later after authentication), mobile pages share a black top banner and a persistent control strip: BACK, FORWARD and MENU. Menu entries remain limited to the actor's permitted features; the navigation controls never grant permissions or complete an operational action. Disabled history directions are shown in grey. The browser's previous/next actions are scoped to a marked in-app history trail; no page content or personal information is retained for navigation. Desktop keeps the sidebar and the same underlying routes. If JavaScript is disabled, mobile navigation links remain available and the browser's own history controls still work.
