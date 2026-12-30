@@ -9,11 +9,11 @@
         <div class="route-stop"><span class="stop-dot"></span><div><small>Hämtning</small><strong>Arbetsplats A</strong></div></div>
         <div class="route-stop"><span class="stop-dot destination"></span><div><small>Leverans</small><strong>Anläggning B</strong></div></div>
     </div>
-    <a class="button primary field-action" asp-action="Pickup">Registrera hämtning</a>
-    <a class="button secondary field-action" asp-action="Delivery">Registrera leverans</a>
-    <a class="button secondary field-action" asp-action="Scan">Skanna QR-kod / platskod</a>
+    <a class="button primary field-action" asp-action="Pickup"><span class="field-symbol" aria-hidden="true">↑</span><span>Registrera hämtning</span></a>
+    <a class="button primary field-action" asp-action="Delivery"><span class="field-symbol" aria-hidden="true">↓</span><span>Registrera leverans</span></a>
+    <a class="button secondary field-action" asp-action="Scan"><span class="field-symbol" aria-hidden="true">▦</span><span>Skanna QR-kod / platskod</span></a>
     <div class="field-links">
-        <a class="button secondary" asp-action="Measurement">Lägg till mätning</a>
-        <a class="button secondary" asp-action="Deviation">Rapportera avvikelse</a>
+        <a class="button secondary field-action" asp-action="Measurement"><span class="field-symbol" aria-hidden="true">+</span><span>Lägg till mätning</span></a>
+        <a class="button danger field-action" asp-action="Deviation"><span class="field-symbol" aria-hidden="true">!</span><span>Rapportera avvikelse</span></a>
     </div>
 </section>

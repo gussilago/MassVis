@@ -48,7 +48,7 @@
             </aside>
         }
         <main id="content" class="content">
-            @if (TempData["Notice"] is string notice) { <div class="notice" role="status">@notice</div> }
+            @if (TempData["Notice"] is string notice) { <div class="success" role="status">@notice</div> }
             @if (TempData["Error"] is string error) { <div class="error" role="alert">@error</div> }
             @RenderBody()
         </main>

@@ -13,7 +13,7 @@
         <label for="unit">Enhet</label>
         <select id="unit">@foreach(var unit in Enum.GetValues<QuantityUnit>()) { <option>@Navigation.UnitName(unit)</option> }</select>
         <label for="reference">Mätunderlag (valfritt)</label><input id="reference" type="text" placeholder="Referens eller kommentar" />
-        <button class="button primary" disabled>Spara mätning</button>
+        <button class="button affirmative field-action" disabled><span class="field-symbol" aria-hidden="true">✓</span><span>Spara mätning</span></button>
         <small>Formulärskiss. Mätning och metodspecifika fält implementeras senare.</small>
     </div>
 </section>

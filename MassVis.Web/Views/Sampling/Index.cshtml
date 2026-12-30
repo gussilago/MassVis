@@ -11,7 +11,7 @@
         <label for="sampleClass">Provkrav</label>
         <select id="sampleClass">@foreach(var requirement in Enum.GetValues<SamplingClass>()) { <option>@requirement</option> }</select>
         <label for="notes">Anteckningar</label><textarea id="notes" rows="3"></textarea>
-        <button class="button primary" disabled>Spara prov</button>
+        <button class="button affirmative field-action" disabled><span class="field-symbol" aria-hidden="true">✓</span><span>Spara prov</span></button>
         <a class="button secondary" asp-action="Result">Registrera analysresultat</a>
         <small>Exempelvyer — inga prov lagras ännu.</small>
     </div>
