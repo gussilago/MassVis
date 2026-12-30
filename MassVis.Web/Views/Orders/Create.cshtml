@@ -1,0 +1,15 @@
+@{ ViewData["Title"] = "Ny transportorder"; }
+<a class="back-link" asp-action="Index">Till transportorder</a>
+<h1>Ny transportorder</h1>
+<div class="card form-stack" style="max-width:720px">
+    <label for="source">Ursprungsplats / hämtningszon</label><input id="source" placeholder="Sök på plats eller zon" />
+    <label for="destination">Mottagande anläggning / zon</label><input id="destination" placeholder="Sök på anläggning eller zon" />
+    <label for="material">Materialtyp</label><input id="material" placeholder="Sök på material" />
+    <label for="wasteCode">Avfallskod</label><input id="wasteCode" placeholder="Sök på kod eller benämning" />
+    <label for="sample">Provunderlag</label><input id="sample" placeholder="Sök på provreferens" />
+    <label for="driver">Transportör</label><input id="driver" placeholder="Välj transportör" />
+    <label for="date">Planerat datum</label><input type="date" id="date" />
+    <label for="notes">Instruktioner</label><textarea id="notes" rows="3"></textarea>
+    <button class="button primary" disabled>Skapa transportorder</button>
+    <small>Formulärskiss. Register, sökning och lagring kopplas in senare.</small>
+</div>

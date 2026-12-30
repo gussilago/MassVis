@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../MassVis.Business/MassVis.Business.csproj" />
+    <ProjectReference Include="../MassVis.Data/MassVis.Data.csproj" />
+  </ItemGroup>
+</Project>

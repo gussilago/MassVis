@@ -1,0 +1,18 @@
+@{
+    ViewData["Title"] = "Provtagning";
+}
+<section class="field-workspace">
+    <h1>Provtagning</h1>
+    <div class="card form-stack">
+        <h2>Registrera prov</h2>
+        <label for="zone">Provplats / jordzon</label>
+        <select id="zone"><option>Provplats A (exempel)</option><option>Provplats B (exempel)</option></select>
+        <label for="reference">Provtagningsreferens</label><input id="reference" placeholder="Ange referens" />
+        <label for="sampleClass">Provkrav</label>
+        <select id="sampleClass">@foreach(var requirement in Enum.GetValues<SamplingClass>()) { <option>@requirement</option> }</select>
+        <label for="notes">Anteckningar</label><textarea id="notes" rows="3"></textarea>
+        <button class="button primary" disabled>Spara prov</button>
+        <a class="button secondary" asp-action="Result">Registrera analysresultat</a>
+        <small>Exempelvyer — inga prov lagras ännu.</small>
+    </div>
+</section>

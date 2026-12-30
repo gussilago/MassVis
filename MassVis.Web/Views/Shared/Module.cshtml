@@ -1,0 +1,30 @@
+@model ModulePageViewModel
+@{
+    ViewData["Title"] = Model.Current?.Name ?? Model.Title;
+}
+<div class="page-header">
+    <div>
+        @if (Model.Current is not null) { <a class="back-link" asp-controller="@Model.Controller" asp-action="Index">@Model.Title</a> }
+        <h1>@(Model.Current?.Name ?? Model.Title)</h1>
+        <p>@(Model.Current?.Description ?? Model.Description)</p>
+    </div>
+</div>
+@if (Model.Current is null)
+{
+    <div class="card-grid">
+        @foreach (var operation in Model.Operations)
+        {
+            <a class="card navigation-card" asp-controller="@Model.Controller" asp-action="Page" asp-route-operation="@operation.Key">
+                <h2>@operation.Name</h2><p>@operation.Description</p>
+            </a>
+        }
+    </div>
+}
+else
+{
+    <section class="card empty-state">
+        <h2>Arbetsyta förberedd</h2>
+        <p>Datakoppling och verksamhetsfunktioner tillkommer i nästa utvecklingsetapp.</p>
+        <a class="button secondary" asp-controller="@Model.Controller" asp-action="Index">Tillbaka</a>
+    </section>
+}

@@ -1,0 +1,25 @@
+@{
+    ViewData["Title"] = "Välj roll";
+}
+<div class="intro">
+    <h1>Välj roll</h1>
+    <p>Förhandsvisa de olika arbetsytorna utan kommunal inloggning.</p>
+    <div class="card-grid roles">
+        @foreach (var role in Enum.GetValues<UserRole>())
+        {
+            <form class="card role-card" asp-controller="Preview" asp-action="Switch" method="post">
+                <input type="hidden" name="role" value="@role" />
+                <h2>@Navigation.RoleName(role)</h2>
+                <p>@(role switch
+                {
+                    UserRole.Driver => "Hämtning, leverans och mätning.",
+                    UserRole.Sampler => "Provplatser och analysresultat.",
+                    UserRole.FacilityManager => "Lager, order, zoner och attest.",
+                    UserRole.ReportViewer => "Statistik och rapporter.",
+                    _ => "Samtliga arbetsytor, inställningar och aktivitetslogg."
+                })</p>
+                <button class="button primary" type="submit">Öppna arbetsyta</button>
+            </form>
+        }
+    </div>
+</div>

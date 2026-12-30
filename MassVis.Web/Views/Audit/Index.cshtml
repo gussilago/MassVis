@@ -1,0 +1,31 @@
+@model AuditViewModel
+@{ ViewData["Title"] = "Aktivitetslogg"; }
+<div class="page-header"><div><h1>Aktivitetslogg</h1><p>Vem gjorde vad, när och i vilken arbetsyta?</p></div></div>
+<div class="notice">Förhandsvisningens händelser försvinner när programmet startas om.</div>
+<form class="card audit-search" asp-action="Index" method="get">
+    <div><label for="actor">Användare</label><input id="actor" name="actor" value="@Model.Query.Actor" placeholder="Namn eller ID" /></div>
+    <div><label for="target">Objekt</label><input id="target" name="target" value="@Model.Query.Target" placeholder="Typ eller ID" /></div>
+    <div><label for="action">Händelse</label><select id="action" name="event"><option value="">Alla</option>
+        @foreach(var action in Enum.GetValues<AuditAction>()) { <option value="@action" selected="@(Model.Query.Action == action)">@Navigation.AuditName(action)</option> }
+    </select></div>
+    <div><label for="from">Från (UTC)</label><input type="datetime-local" id="from" name="from" value="@(Model.Query.From?.UtcDateTime.ToString("yyyy-MM-ddTHH:mm"))" /></div>
+    <div><label for="to">Till (UTC)</label><input type="datetime-local" id="to" name="to" value="@(Model.Query.To?.UtcDateTime.ToString("yyyy-MM-ddTHH:mm"))" /></div>
+    <button class="button primary" type="submit">Sök</button>
+</form>
+<section class="card">
+    <h2>@Model.Entries.Count händelser</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Tid (UTC)</th><th>Användare</th><th>Händelse</th><th>Objekt</th><th>Ändring</th><th>Utfall</th><th>Referens</th></tr></thead>
+            <tbody>
+            @foreach(var entry in Model.Entries)
+            {
+                <tr><td>@entry.OccurredAt.UtcDateTime.ToString("yyyy-MM-dd HH:mm:ss")</td><td>@entry.ActorName<small>@entry.ActorId</small></td>
+                    <td>@Navigation.AuditName(entry.Action)</td><td>@entry.TargetType<small>@entry.TargetId</small></td><td>@entry.OldValue @(entry.NewValue is null ? "" : "→") @entry.NewValue</td>
+                    <td>@(entry.Outcome == "Succeeded" ? "Utförd" : entry.Outcome == "Denied" ? "Nekad" : entry.Outcome)</td><td><small>@entry.CorrelationId</small></td></tr>
+            }
+            </tbody>
+        </table>
+    </div>
+    @if(Model.Entries.Count == 0) { <p>Inga händelser matchar sökningen.</p> }
+</section>

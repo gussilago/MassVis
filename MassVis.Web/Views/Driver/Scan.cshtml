@@ -1,0 +1,9 @@
+@{ ViewData["Title"] = "Platskod"; }
+<section class="field-workspace">
+    <a class="back-link" asp-action="Index">Till transport</a>
+    <h1>Identifiera plats</h1>
+    <div class="card form-stack"><h2>QR-kod</h2><p>Skanning kopplas in i transportflödet.</p>
+        <label for="code">Ange platskod manuellt</label><input id="code" placeholder="Platskod" />
+        <button class="button primary" disabled>Bekräfta plats</button>
+    </div>
+</section>

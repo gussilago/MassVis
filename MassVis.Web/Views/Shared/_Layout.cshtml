@@ -1,0 +1,58 @@
+@inject IConfigurationService Configuration
+@{
+    var actor = User.GetActor();
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+    var items = actor is null ? Array.Empty<NavigationItem>() :
+        Navigation.Items.Where(x => Configuration.CanAccess(actor.Role, x.Feature)).ToArray();
+}
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>@ViewData["Title"] – MassVis</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <a class="skip-link" href="#content">Hoppa till innehåll</a>
+    <header class="topbar">
+        <a class="brand" asp-controller="Home" asp-action="Index"><span class="brand-mark" aria-hidden="true">M</span> MassVis</a>
+        <span class="preview-label">Lokal förhandsvisning</span>
+        @if (actor is not null)
+        {
+            <a class="role-link" asp-controller="Preview" asp-action="Index">@Navigation.RoleName(actor.Role) <span>Byt roll</span></a>
+        }
+    </header>
+    <div class="shell @(actor is null ? "no-nav" : actor.Role is UserRole.Driver or UserRole.Sampler ? "field-shell" : "")">
+        @if (actor is not null)
+        {
+            <aside class="sidebar">
+                <details open>
+                    <summary>Meny</summary>
+                    <nav aria-label="Huvudmeny">
+                        <a class="nav-link @(controller == "Home" ? "current" : "")" asp-controller="Home" asp-action="Index">Översikt</a>
+                        @foreach (var group in items.GroupBy(x => x.Group))
+                        {
+                            <div class="nav-heading">@group.Key</div>
+                            @foreach (var item in group)
+                            {
+                                <a class="nav-link @(controller == item.Controller ? "current" : "")" asp-controller="@item.Controller" asp-action="Index">@item.Definition.Name</a>
+                            }
+                        }
+                    </nav>
+                </details>
+                <form asp-controller="Preview" asp-action="Exit" method="post">
+                    <button class="button secondary" type="submit">Avsluta förhandsvisning</button>
+                </form>
+            </aside>
+        }
+        <main id="content" class="content">
+            @if (TempData["Notice"] is string notice) { <div class="notice" role="status">@notice</div> }
+            @if (TempData["Error"] is string error) { <div class="error" role="alert">@error</div> }
+            @RenderBody()
+        </main>
+    </div>
+    <footer>MassVis · Utvecklingsversion · Endast testdata</footer>
+</body>
+</html>

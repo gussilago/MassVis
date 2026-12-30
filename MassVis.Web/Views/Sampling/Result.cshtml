@@ -1,0 +1,11 @@
+@{ ViewData["Title"] = "Analysresultat"; }
+<section class="field-workspace">
+    <a class="back-link" asp-action="Index">Till provtagning</a>
+    <h1>Registrera analysresultat</h1>
+    <div class="card form-stack"><label for="reference">Provreferens</label><input id="reference" />
+        <label for="analyte">Ämne</label><input id="analyte" />
+        <label for="value">Mätvärde</label><input id="value" type="number" step="any" />
+        <label for="unit">Enhet</label><input id="unit" />
+        <button class="button primary" disabled>Spara resultat</button><small>Registrering och dokumentkoppling implementeras senare.</small>
+    </div>
+</section>

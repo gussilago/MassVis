@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../MassVis.Data/MassVis.Data.csproj" />
+    <ProjectReference Include="../MassVis.Calculations/MassVis.Calculations.fsproj" />
+  </ItemGroup>
+</Project>

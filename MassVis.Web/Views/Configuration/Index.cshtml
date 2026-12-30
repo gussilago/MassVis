@@ -1,0 +1,53 @@
+@model ConfigurationViewModel
+@{ ViewData["Title"] = "Inställningar"; }
+<div class="page-header"><div><h1>Inställningar</h1><p>Funktioner och verksamhetsregister</p></div><a class="button primary" href="#available">＋ Aktivera funktion</a></div>
+<div class="notice">Ändringar sparas endast under den lokala förhandsvisningen och loggas i aktivitetsloggen.</div>
+<section class="card">
+    <h2>Aktiva funktioner</h2>
+    @foreach(var feature in Model.Features.Where(x => x.Enabled))
+    {
+        <div class="setting-row"><div><strong>@feature.Definition.Name</strong><small>@feature.Definition.Description</small></div>
+            @if(feature.Definition.Required) { <span class="muted">Grundfunktion</span> }
+            else
+            {
+                <form asp-action="SetFeature" method="post"><input type="hidden" name="feature" value="@feature.Definition.Code" /><input type="hidden" name="enabled" value="false" /><button class="button secondary" type="submit">Inaktivera</button></form>
+            }
+        </div>
+    }
+</section>
+<section class="card" id="available">
+    <h2>Tillgängliga funktioner</h2>
+    @if(!Model.Features.Any(x => !x.Enabled)) { <p>Alla förberedda funktioner är aktiverade.</p> }
+    @foreach(var feature in Model.Features.Where(x => !x.Enabled))
+    {
+        <div class="setting-row"><div><strong>@feature.Definition.Name</strong><small>@feature.Definition.Description</small></div>
+            <form asp-action="SetFeature" method="post"><input type="hidden" name="feature" value="@feature.Definition.Code" /><input type="hidden" name="enabled" value="true" /><button class="button primary" type="submit">Aktivera</button></form>
+        </div>
+    }
+</section>
+<section class="card">
+    <h2>Mätmetoder</h2>
+    @foreach (var method in Model.MeasurementMethods)
+    {
+        <div class="setting-row"><div><strong>@Navigation.MethodName(method.Code)</strong><small>@(method.Enabled ? "Aktiverad" : "Inaktiverad")</small></div>
+            <form asp-action="SetMethod" method="post"><input type="hidden" name="method" value="@method.Code" /><input type="hidden" name="enabled" value="@(!method.Enabled ? "true" : "false")" /><button class="button secondary" type="submit">@(method.Enabled ? "Inaktivera" : "Aktivera")</button></form>
+        </div>
+    }
+</section>
+<section class="card">
+    <h2>Transportflöde</h2>
+    <div class="setting-row"><div><strong>Mätning före leverans</strong><small>@(Model.RequireMeasurementBeforeDelivery ? "Obligatorisk" : "Frivillig")</small></div>
+        <form asp-action="SetMeasurementRequirement" method="post"><input type="hidden" name="required" value="@(!Model.RequireMeasurementBeforeDelivery ? "true" : "false")" /><button class="button secondary" type="submit">@(Model.RequireMeasurementBeforeDelivery ? "Gör frivillig" : "Gör obligatorisk")</button></form>
+    </div>
+    <small>Inställningen är förberedd; leveransvalidering tillkommer senare.</small>
+</section>
+<section class="card">
+    <h2>Materialtyper</h2>
+    @if(Model.MaterialTypes.Count == 0) { <p>Inga materialtyper i demoregistret.</p> }
+    @foreach(var material in Model.MaterialTypes) { <div class="setting-row"><strong>@material.Name</strong><span>@Navigation.UnitName(material.DefaultUnit)</span></div> }
+    <form class="form-stack" asp-action="AddMaterialType" method="post">
+        <label for="materialName">Ny materialtyp</label><input id="materialName" name="name" required maxlength="100" />
+        <label for="quantityUnit">Standardenhet</label><select id="quantityUnit" name="unit">@foreach(var unit in Enum.GetValues<QuantityUnit>()) { <option value="@unit">@Navigation.UnitName(unit)</option> }</select>
+        <button class="button primary" type="submit">＋ Lägg till materialtyp</button>
+    </form>
+</section>

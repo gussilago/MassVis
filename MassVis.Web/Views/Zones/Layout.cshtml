@@ -1,0 +1,19 @@
+@{ ViewData["Title"] = "Anläggningskarta"; }
+<a class="back-link" asp-action="Index">Till zoner</a>
+<h1>Anläggningskarta</h1>
+<p>Illustrativ rutnätslayout, inte en verklig anläggning.</p>
+<div class="card">
+    <div class="zone-grid" role="img" aria-label="Rutnät med tre exempelzoner och en transportväg">
+        <div class="zone zone-a">A1<br />Jordmassor</div>
+        <div class="zone zone-b">A2<br />Grus</div>
+        <div class="zone zone-c">B1<br />Ledig</div>
+        <div class="zone-road">Transportväg</div>
+    </div>
+    <div class="zone-key"><span class="key-block"></span> Betongblock <span class="key-barrier"></span> Barriär <span class="key-line"></span> Markering</div>
+</div>
+<div class="card form-stack" style="max-width:720px"><h2>Zonegenskaper</h2>
+    <label for="name">Zonnamn</label><input id="name" placeholder="Exempel: A1" />
+    <label for="boundary">Avgränsning</label><select id="boundary"><option>Betongblock</option><option>Barriär</option><option>Markering</option></select>
+    <label for="size">Rutstorlek (meter)</label><input id="size" type="number" step="any" min="0" />
+    <button class="button primary" disabled>Spara layout</button><small>Redigering, halvceller och beräknad kapacitet tillkommer.</small>
+</div>

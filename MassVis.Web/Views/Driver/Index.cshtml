@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Transport";
+}
+<section class="field-workspace">
+    <h1>Dagens transportuppdrag</h1>
+    <div class="card task-card">
+        <span class="eyebrow">Exempeluppdrag</span>
+        <h2>Transport av jordmassor</h2>
+        <div class="route-stop"><span class="stop-dot"></span><div><small>Hämtning</small><strong>Arbetsplats A</strong></div></div>
+        <div class="route-stop"><span class="stop-dot destination"></span><div><small>Leverans</small><strong>Anläggning B</strong></div></div>
+    </div>
+    <a class="button primary field-action" asp-action="Pickup">Registrera hämtning</a>
+    <a class="button secondary field-action" asp-action="Delivery">Registrera leverans</a>
+    <a class="button secondary field-action" asp-action="Scan">Skanna QR-kod / platskod</a>
+    <div class="field-links">
+        <a class="button secondary" asp-action="Measurement">Lägg till mätning</a>
+        <a class="button secondary" asp-action="Deviation">Rapportera avvikelse</a>
+    </div>
+</section>

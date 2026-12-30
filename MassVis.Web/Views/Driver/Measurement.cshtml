@@ -1,0 +1,19 @@
+@model MeasurementMethodCode[]
+@{ ViewData["Title"] = "Mätning"; }
+<section class="field-workspace">
+    <a class="back-link" asp-action="Index">Till transport</a>
+    <h1>Lägg till mätning</h1>
+    <div class="card form-stack">
+        <label for="method">Mätmetod</label>
+        <select id="method">
+            @foreach (var method in Model) { <option value="@method">@Navigation.MethodName(method)</option> }
+        </select>
+        @if (Model.Length == 0) { <p>Ingen mätmetod är aktiverad.</p> }
+        <label for="quantity">Mängd</label><input id="quantity" type="number" step="any" min="0" placeholder="Ange mängd" />
+        <label for="unit">Enhet</label>
+        <select id="unit">@foreach(var unit in Enum.GetValues<QuantityUnit>()) { <option>@Navigation.UnitName(unit)</option> }</select>
+        <label for="reference">Mätunderlag (valfritt)</label><input id="reference" type="text" placeholder="Referens eller kommentar" />
+        <button class="button primary" disabled>Spara mätning</button>
+        <small>Formulärskiss. Mätning och metodspecifika fält implementeras senare.</small>
+    </div>
+</section>

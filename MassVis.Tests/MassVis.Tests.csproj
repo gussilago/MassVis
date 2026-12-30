@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MassVis.Business/MassVis.Business.csproj" />
+    <ProjectReference Include="../MassVis.Data/MassVis.Data.csproj" />
+    <ProjectReference Include="../MassVis.Calculations/MassVis.Calculations.fsproj" />
+  </ItemGroup>
+</Project>

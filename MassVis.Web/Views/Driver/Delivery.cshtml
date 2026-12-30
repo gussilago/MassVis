@@ -1,0 +1,11 @@
+@model bool
+@{ ViewData["Title"] = "Leverans"; }
+<section class="field-workspace">
+    <a class="back-link" asp-action="Index">Till transport</a>
+    <h1>Registrera leverans</h1>
+    <div class="card"><small>Exempeluppdrag</small><h2>Anläggning B</h2><p>Jordmassor från Arbetsplats A</p></div>
+    @if (Model) { <div class="notice">Mätning krävs enligt förhandsvisningens inställning.</div> }
+    <a class="button secondary field-action" asp-action="Measurement">Lägg till mätning</a>
+    <button class="button primary field-action" disabled>Bekräfta leverans</button>
+    <p class="muted">Registrering kopplas in när transportflödet implementeras.</p>
+</section>

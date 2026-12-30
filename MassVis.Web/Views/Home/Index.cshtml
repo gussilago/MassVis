@@ -1,0 +1,32 @@
+@inject IConfigurationService Configuration
+@{
+    ViewData["Title"] = "Översikt";
+    var role = User.RequireActor().Role;
+    var items = Navigation.Items.Where(x => Configuration.CanAccess(role, x.Feature)).ToArray();
+}
+<div class="page-header">
+    <div><h1>Översikt</h1><p>@Navigation.RoleName(role)</p></div>
+    @if (Configuration.CanAccess(role, FeatureCode.Configuration))
+    {
+        <a class="button primary" asp-controller="Configuration" asp-action="Index">＋ Hantera funktioner</a>
+    }
+</div>
+@if (role is UserRole.Administrator or UserRole.FacilityManager or UserRole.ReportViewer)
+{
+    <section class="stat-grid" aria-label="Nyckeltal">
+        <div class="card stat"><span>Material i lager</span><strong>—</strong><small>ton</small></div>
+        <div class="card stat"><span>Beräknat lagervärde</span><strong>—</strong><small>kr</small></div>
+        <div class="card stat"><span>Återanvändning i år</span><strong>—</strong><small>ton</small></div>
+        <div class="card stat"><span>Beräknad besparing</span><strong>—</strong><small>kr</small></div>
+    </section>
+}
+<h2>Arbetsytor</h2>
+@if (items.Length == 0) { <p>Inga aktiva arbetsytor för denna roll.</p> }
+<div class="card-grid">
+    @foreach (var item in items)
+    {
+        <a class="card navigation-card" asp-controller="@item.Controller" asp-action="Index">
+            <h3>@item.Definition.Name</h3><p>@item.Definition.Description</p>
+        </a>
+    }
+</div>
